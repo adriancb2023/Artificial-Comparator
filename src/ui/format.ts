@@ -121,6 +121,31 @@ export function formatMeasurement(measurement: Measurement | null): string {
   }
 }
 
+export type PublishedKind = "index" | "seconds" | "tokens" | "usd-per-million" | "score";
+
+export function formatPublished(
+  value: number,
+  kind: PublishedKind,
+  scoreUnit: string | null = null,
+): string {
+  switch (kind) {
+    case "index":
+      return formatNumber(value);
+    case "seconds":
+      return `${formatNumber(value)} s`;
+    case "tokens":
+      return `${formatNumber(value)} tokens`;
+    case "usd-per-million":
+      return `${formatNumber(value)} USD/millón`;
+    case "score":
+      return scoreUnit === "percent" ? `${formatNumber(value)} %` : formatNumber(value);
+    default: {
+      const exhaustive: never = kind;
+      return exhaustive;
+    }
+  }
+}
+
 export function formatBalance(value: number | null): string {
   if (value === null) {
     return "No publicado";

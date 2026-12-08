@@ -1,0 +1,723 @@
+{
+  "catalogId": "google/gemini-4-neon",
+  "name": "Gemini 4 Neon",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+      "intelligence": 61.5497642907825,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 90.1504349594429,
+      "ttftSeconds": 60.1491372421651,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 79.33804374911678,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 60.5,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 44.4105303030303,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 24.592037429593876,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 28,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 5.833333333333333,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 52.97991220940478,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 64.07298453307638,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 71.3,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "MKA",
+          "score": 56.482175896449725,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 31.6666666666667,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 63.636363636363605,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 65.1515151515151,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 70,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 60.46666666666667,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-3D",
+          "score": 1246.4944,
+          "unit": "elo",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1696.64,
+          "unit": "elo",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 85.58,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 61.2,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": "Antigravity CLI",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "high",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+      "intelligence": 59.8209643895434,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 98.2337059031263,
+      "ttftSeconds": 31.0012190042927,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 79.2440904479822,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 59,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 43.277272727272695,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 20.787965211487254,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 33.4,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 54.559007368608356,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 62.98950134585836,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 68.4,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "MKA",
+          "score": 54.59386898347637,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 28.888888888888896,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 61.616161616161605,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 63.636363636363605,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 65.71428571428571,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 59.4,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1631.44,
+          "unit": "elo",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+      "intelligence": 54.91279955124,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 101.015365205273,
+      "ttftSeconds": 24.5888720181827,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 77.80512672067628,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 61.5,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 36.9268434343434,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 11.964154603467968,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 32.8,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 54.61254541100713,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 63.167656606345254,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 63.6,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "MKA",
+          "score": 50.90673340843892,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 30.555555555555603,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.5454545454545,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 55.050505050505,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 54.7619047619048,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 57.93333333333334,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1516.38,
+          "unit": "elo",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+      "intelligence": 44.0831506204565,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 97.4490644354318,
+      "ttftSeconds": 14.9909942542792,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 75.99496719970632,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 62,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 26.9490151515151,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 5.820325135191337,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 31.4,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 54.261813285764745,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 60.920612374489934,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 54.2,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "MKA",
+          "score": 43.35029100117755,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 26.1111111111111,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 32.8282828282828,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 32.8282828282828,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 27.142857142857103,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 56.63333333333333,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1294.54,
+          "unit": "elo",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-neon",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 61.62,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

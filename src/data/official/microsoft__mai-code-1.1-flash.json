@@ -1,0 +1,25 @@
+{
+  "catalogId": "microsoft/mai-code-1.1-flash",
+  "name": "MAI-Code-1.1-Flash",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+      "intelligence": null,
+      "inputUsdPerMillion": 0.2,
+      "outputUsdPerMillion": 1.2,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": []
+    }
+  ],
+  "pagesNotFound": [
+    "https://artificialanalysis.ai/es/models/mai-code-1-1-flash",
+    "https://artificialanalysis.ai/es/models/mai-code-1.1-flash",
+    "https://artificialanalysis.ai/es/models/microsoft-mai-code-1-1-flash",
+    "https://artificialanalysis.ai/es/models/mai-code-1-1"
+  ]
+}

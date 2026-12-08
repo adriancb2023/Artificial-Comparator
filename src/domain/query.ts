@@ -1,5 +1,6 @@
 import { categoryScore } from "./coding-categories";
-import { focusMean, headline } from "./metrics";
+import { focusMean, headline, referenceProvider } from "./metrics";
+import { hasOfficial, referenceSheet } from "./official";
 import type { Focus, ModalityIn, Model, Surface } from "./schema";
 
 export type FocusFilter = "all" | Focus;
@@ -10,9 +11,7 @@ export type Filters = {
   surface: "any" | Surface;
   modality: "any" | ModalityIn;
   minContextTokens: number;
-  maxCostUsd: number | null;
-  maxTtftMs: number | null;
-  maxDurationSec: number | null;
+  maxTtftSeconds: number | null;
 };
 
 export type SortKey =
@@ -24,10 +23,11 @@ export type SortKey =
   | "ttft"
   | "balance"
   | "context"
+  | "inputPrice"
+  | "outputPrice"
   | "license"
   | "creator"
   | "sweVerified"
-  | "humanEval"
   | "liveCode"
   | "terminal21"
   | "swePro"
@@ -42,9 +42,7 @@ export const INITIAL_FILTERS: Filters = {
   surface: "any",
   modality: "any",
   minContextTokens: 0,
-  maxCostUsd: null,
-  maxTtftMs: null,
-  maxDurationSec: null,
+  maxTtftSeconds: null,
 };
 
 export type Toggle =
@@ -64,6 +62,8 @@ export function defaultSortDirection(sort: SortKey): SortDirection {
     case "cost":
     case "duration":
     case "ttft":
+    case "inputPrice":
+    case "outputPrice":
     case "license":
     case "creator":
       return "asc";
@@ -72,7 +72,6 @@ export function defaultSortDirection(sort: SortKey): SortDirection {
     case "context":
     case "balance":
     case "sweVerified":
-    case "humanEval":
     case "liveCode":
     case "terminal21":
     case "swePro":
@@ -132,19 +131,25 @@ function sortValue(model: Model, filters: Filters, sort: SortKey): number | null
       }
       return focusMean(model.benchmarks, filters.focus);
     case "intelligence":
+      if (hasOfficial(model.id)) {
+        return referenceSheet(model.id)?.intelligence ?? null;
+      }
       return model.intelligence?.value ?? null;
     case "cost":
       return metrics.cost?.value ?? null;
     case "duration":
       return metrics.duration?.value ?? null;
     case "ttft":
-      return metrics.provider.ttftMs?.value ?? null;
+      return publishedTtftSeconds(model);
+    case "inputPrice":
+      return publishedInputUsd(model);
+    case "outputPrice":
+      return publishedOutputUsd(model);
     case "context":
-      return model.contextTokens?.value ?? null;
+      return publishedContextTokens(model);
     case "balance":
       return metrics.balance;
     case "sweVerified":
-    case "humanEval":
     case "liveCode":
     case "terminal21":
     case "swePro":
@@ -162,6 +167,35 @@ function sortValue(model: Model, filters: Filters, sort: SortKey): number | null
   }
 }
 
+function publishedContextTokens(model: Model): number | null {
+  if (hasOfficial(model.id)) {
+    return referenceSheet(model.id)?.contextTokens ?? null;
+  }
+  return model.contextTokens?.value ?? null;
+}
+
+function publishedTtftSeconds(model: Model): number | null {
+  if (hasOfficial(model.id)) {
+    return referenceSheet(model.id)?.ttftSeconds ?? null;
+  }
+  const ttft = referenceProvider(model).ttftMs;
+  return ttft === null ? null : ttft.value / 1000;
+}
+
+function publishedInputUsd(model: Model): number | null {
+  if (hasOfficial(model.id)) {
+    return referenceSheet(model.id)?.inputUsdPerMillion ?? null;
+  }
+  return referenceProvider(model).inputUsdPerMillion?.value ?? null;
+}
+
+function publishedOutputUsd(model: Model): number | null {
+  if (hasOfficial(model.id)) {
+    return referenceSheet(model.id)?.outputUsdPerMillion ?? null;
+  }
+  return referenceProvider(model).outputUsdPerMillion?.value ?? null;
+}
+
 function matches(model: Model, filters: Filters): boolean {
   if (filters.focus !== "all" && focusMean(model.benchmarks, filters.focus) === null) {
     return false;
@@ -176,24 +210,14 @@ function matches(model: Model, filters: Filters): boolean {
     return false;
   }
   if (filters.minContextTokens > 0) {
-    if (model.contextTokens === null || model.contextTokens.value < filters.minContextTokens) {
+    const context = publishedContextTokens(model);
+    if (context === null || context < filters.minContextTokens) {
       return false;
     }
   }
-  const metrics = headline(model);
-  if (filters.maxCostUsd !== null) {
-    if (metrics.cost === null || metrics.cost.value > filters.maxCostUsd) {
-      return false;
-    }
-  }
-  if (filters.maxTtftMs !== null) {
-    const ttft = metrics.provider.ttftMs;
-    if (ttft === null || ttft.value > filters.maxTtftMs) {
-      return false;
-    }
-  }
-  if (filters.maxDurationSec !== null) {
-    if (metrics.duration === null || metrics.duration.value > filters.maxDurationSec) {
+  if (filters.maxTtftSeconds !== null) {
+    const ttft = publishedTtftSeconds(model);
+    if (ttft === null || ttft > filters.maxTtftSeconds) {
       return false;
     }
   }

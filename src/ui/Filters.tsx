@@ -6,17 +6,16 @@ import { parseOptionalNumber, surfaceLabel } from "./format";
 const SORTS: { id: SortKey; label: string }[] = [
   { id: "name", label: "Modelo" },
   { id: "sweVerified", label: "Ing. software" },
-  { id: "humanEval", label: "Generar código" },
   { id: "liveCode", label: "Competitiva" },
   { id: "terminal21", label: "Terminal" },
   { id: "swePro", label: "Ing. difícil" },
   { id: "deepSwe", label: "Agente" },
   { id: "terminal40", label: "Terminal difícil" },
   { id: "intelligence", label: "Inteligencia" },
-  { id: "cost", label: "Coste por tarea" },
-  { id: "duration", label: "Tiempo por tarea" },
   { id: "ttft", label: "TTFT" },
   { id: "context", label: "Contexto" },
+  { id: "inputPrice", label: "Entrada" },
+  { id: "outputPrice", label: "Salida" },
   { id: "license", label: "Licencia" },
   { id: "creator", label: "Creador" },
 ];
@@ -27,22 +26,16 @@ export function Filters(props: {
   taskSize: TaskSize;
   count: number;
   total: number;
-  maxCostText: string;
   maxTtftText: string;
-  maxDurationText: string;
   onLicense: (license: FilterState["license"]) => void;
   onSurface: (surface: FilterState["surface"]) => void;
   onModality: (modality: FilterState["modality"]) => void;
   onMinContext: (tokens: number) => void;
-  onMaxCostText: (text: string) => void;
   onMaxTtftText: (text: string) => void;
-  onMaxDurationText: (text: string) => void;
   onSort: (sort: SortKey) => void;
   onTaskSize: (size: TaskSize) => void;
 }) {
-  const costInvalid = props.maxCostText.trim() !== "" && parseOptionalNumber(props.maxCostText) === null;
   const ttftInvalid = props.maxTtftText.trim() !== "" && parseOptionalNumber(props.maxTtftText) === null;
-  const durationInvalid = props.maxDurationText.trim() !== "" && parseOptionalNumber(props.maxDurationText) === null;
 
   return (
     <section className="filters">
@@ -117,33 +110,13 @@ export function Filters(props: {
           </select>
         </label>
         <label>
-          Coste máximo por tarea, USD
-          <input
-            inputMode="decimal"
-            value={props.maxCostText}
-            aria-invalid={costInvalid}
-            placeholder="Sin tope"
-            onChange={(event) => props.onMaxCostText(event.target.value)}
-          />
-        </label>
-        <label>
-          TTFT máximo, ms
+          TTFT máximo, s
           <input
             inputMode="decimal"
             value={props.maxTtftText}
             aria-invalid={ttftInvalid}
             placeholder="Sin tope"
             onChange={(event) => props.onMaxTtftText(event.target.value)}
-          />
-        </label>
-        <label>
-          Tiempo máximo, s
-          <input
-            inputMode="decimal"
-            value={props.maxDurationText}
-            aria-invalid={durationInvalid}
-            placeholder="Sin tope"
-            onChange={(event) => props.onMaxDurationText(event.target.value)}
           />
         </label>
         <label>

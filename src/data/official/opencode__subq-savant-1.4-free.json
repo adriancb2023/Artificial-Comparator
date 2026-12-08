@@ -1,0 +1,23 @@
+{
+  "catalogId": "opencode/subq-savant-1.4-free",
+  "name": "SubQ Savant 1.4 Free",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "high",
+      "sourceUrl": "https://opencode.ai/zen/v1/models",
+      "intelligence": null,
+      "inputUsdPerMillion": 0,
+      "outputUsdPerMillion": 0,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": 4194304,
+      "benchmarks": []
+    }
+  ],
+  "pagesNotFound": [
+    "https://artificialanalysis.ai/es/models/subq-savant",
+    "https://artificialanalysis.ai/es/models/subq-savant-1-4"
+  ]
+}

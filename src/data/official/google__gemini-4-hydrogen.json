@@ -1,0 +1,673 @@
+{
+  "catalogId": "google/gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+      "intelligence": 54.0707438832693,
+      "inputUsdPerMillion": 1.5,
+      "outputUsdPerMillion": 7.5,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 172.894215443851,
+      "ttftSeconds": 44.6358049883533,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 76.1441685292264,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 66,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 38.9591919191919,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 14.77273255905827,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 27.6,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 52.61558584350033,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 60.56195995724287,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 58.8,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 21.1111111111111,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 53.5353535353535,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 55.050505050505,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 49.5238095238095,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 50.46666666666667,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-3D",
+          "score": 1196.0114,
+          "unit": "elo",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1566.07,
+          "unit": "elo",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 91.52,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "high",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+      "intelligence": 50.9891028971506,
+      "inputUsdPerMillion": 1.5,
+      "outputUsdPerMillion": 7.5,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 164.442332612187,
+      "ttftSeconds": 18.0799783346953,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 74.43589447089903,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 61.5,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 36.3275252525253,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 11.377011577183016,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 30,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 55.043972686860855,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 60.10298714826195,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 54.9,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 27.222222222222197,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.040404040404,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 56.0606060606061,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 41.428571428571395,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 48.16666666666667,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1494.03,
+          "unit": "elo",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 56.4,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "Antigravity CLI",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+      "intelligence": 41.1319465982478,
+      "inputUsdPerMillion": 1.5,
+      "outputUsdPerMillion": 7.5,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 169.459300020493,
+      "ttftSeconds": 10.6966210903144,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 72.00811773975559,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 61,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 31.523939393939397,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 6.656946148700402,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 32.8,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 55.26191517373147,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 56.47263305739596,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 47.699999999999996,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 20,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 29.292929292929298,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 28.282828282828298,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 15.2380952380952,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 48.333333333333336,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1295.56,
+          "unit": "elo",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+      "intelligence": 26.8936694361562,
+      "inputUsdPerMillion": 1.5,
+      "outputUsdPerMillion": 7.5,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 156.090419695019,
+      "ttftSeconds": 6.15830381592027,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 60.51428460649883,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 48,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 9.28621212121212,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 1.4463715329573275,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 28.199999999999996,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 53.86865288913519,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 50.11778128168706,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 32.2,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 22.2222222222222,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 6.56565656565657,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 6.56565656565657,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 2.38095238095238,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 46.233333333333334,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 948.26,
+          "unit": "elo",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-hydrogen",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.04,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

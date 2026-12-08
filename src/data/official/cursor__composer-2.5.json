@@ -1,0 +1,58 @@
+{
+  "catalogId": "cursor/composer-2.5",
+  "name": "Composer 2.5",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Composer 2.5",
+      "sourceUrl": "https://cursor.com/docs/models-and-pricing",
+      "intelligence": null,
+      "inputUsdPerMillion": 0.5,
+      "outputUsdPerMillion": 2.5,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "SWE-bench Verified",
+          "score": 79.60,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Cursor CLI",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 58.43,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Cursor CLI",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": "Composer 2.5 (Fast)",
+      "sourceUrl": "https://cursor.com/docs/models-and-pricing",
+      "intelligence": null,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": []
+    }
+  ],
+  "pagesNotFound": [
+    "https://artificialanalysis.ai/es/models/composer-2-5",
+    "https://artificialanalysis.ai/es/models/composer-2.5",
+    "https://artificialanalysis.ai/es/models/cursor-composer-2-5",
+    "https://artificialanalysis.ai/es/models/cursor-composer-2.5"
+  ]
+}

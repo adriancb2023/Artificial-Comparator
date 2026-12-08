@@ -1,0 +1,480 @@
+{
+  "catalogId": "google/gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "high",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+      "intelligence": 60.1267489305361,
+      "inputUsdPerMillion": 4,
+      "outputUsdPerMillion": 20,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 62.3366942240055,
+      "ttftSeconds": 72.6614712984564,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 77.81660572624064,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 69,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 40.560606060606105,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 12.712045435134591,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 28.4,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 3.8888888888888884,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 69.1,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "MKA",
+          "score": 54.34311169966699,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 19.4444444444444,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 65.1515151515151,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 66.1616161616162,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 64.7619047619048,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 58.266666666666666,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "VIALS-AA",
+          "score": 63.975155279503106,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "AA-3D",
+          "score": 1200.2982,
+          "unit": "elo",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1610.63,
+          "unit": "elo",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 88.58,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 64.5,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "Antigravity CLI",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+      "intelligence": 58.3597925032889,
+      "inputUsdPerMillion": 4,
+      "outputUsdPerMillion": 20,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 61.4336818000871,
+      "ttftSeconds": 34.3492736796314,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 77.59585317030245,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 69,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 39.4523232323232,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 29.599999999999998,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 67.4,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 18.3333333333333,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 60.606060606060595,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 61.616161616161605,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 62.3809523809524,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 48.93333333333334,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 89.2485549132948,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1601.74,
+          "unit": "elo",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+      "intelligence": 54.1701063997873,
+      "inputUsdPerMillion": 4,
+      "outputUsdPerMillion": 20,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 60.2992905968179,
+      "ttftSeconds": 7.66817773964161,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 63.45940610087639,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 65,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 29.618989898989902,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 28.599999999999998,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 61.9,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 18.8888888888889,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 62.626262626262594,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 62.121212121212096,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 61.9047619047619,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 49.233333333333334,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1567.14,
+          "unit": "elo",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 63.13,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

@@ -1,0 +1,415 @@
+{
+  "catalogId": "anthropic/claude-haiku-4.5",
+  "name": "Claude Haiku 4.5",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+      "intelligence": 7,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5,
+      "publishedBlendUsd": 0.77,
+      "outputTokensPerSec": 91,
+      "ttftSeconds": 29.86,
+      "contextTokens": 200000,
+      "benchmarks": [
+        {
+          "name": "AA-AnalystAgent",
+          "score": 15,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 622,
+          "unit": "elo",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 74.3,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 17.53,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 76.56,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "AIME 2025",
+          "score": 83.7,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 3.2,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 0,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 1.5,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "EnterpriseOps-Gym-AA",
+          "score": 29.4,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 0.4,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 3.8,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 742,
+          "unit": "elo",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 67.2,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 4.5,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 10.4,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "IFBench",
+          "score": 54.3,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "ITBench-AA",
+          "score": 27.3,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "LiveCodeBench",
+          "score": 61.5,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 5,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 59,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 42.2,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 44.2,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 0,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 0,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench Hard",
+          "score": 27.3,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 0,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "𝜏²-Bench Telecom",
+          "score": 54.7,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        },
+        {
+          "name": "𝜏³-Banking",
+          "score": 9.3,
+          "unit": "percent",
+          "pageLabel": "Claude 4.5 Haiku (Reasoning)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "Claude 4.5 Haiku (Non-reasoning)",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/claude-4-5-haiku",
+      "intelligence": null,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5,
+      "publishedBlendUsd": 0.77,
+      "outputTokensPerSec": 90,
+      "ttftSeconds": 1.27,
+      "contextTokens": 200000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Thinking",
+      "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "SWE-bench Verified",
+          "score": 66.6,
+          "unit": "percent",
+          "pageLabel": "Thinking",
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": "Thinking",
+      "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "LiveCodeBench",
+          "score": 41.17,
+          "unit": "percent",
+          "pageLabel": "Thinking",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+          "asOf": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": "Thinking",
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 43.82,
+          "unit": "percent",
+          "pageLabel": "Thinking",
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": "xhigh",
+      "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "SWE-Bench Pro V2",
+          "score": 25.5,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": "Claude Code",
+          "variant": "hard",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": null
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

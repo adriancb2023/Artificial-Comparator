@@ -37,13 +37,14 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 94.44,
+          "value": 95,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -56,19 +57,6 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-08-19",
           "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
-      },
-      {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 44.85,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-06-09",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort max. Accuracy **44.8%** ± 3.8%."
         }
       },
       {
@@ -94,8 +82,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo. Tareas medidas: 89."
+        },
+        "column": true
       },
       {
         "id": "livecodebench",
@@ -107,8 +96,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -121,7 +111,8 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -196,6 +187,25 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo low. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 44.85,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-06-09",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 44.85 ± 3.83. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 41.02,
+            "high": 48.68
+          }
         }
       }
     ],
@@ -294,19 +304,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 54.85,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-01",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort high. Accuracy **54.8%** ± 3.4%."
-        }
-      },
-      {
         "id": "swe-bench-pro",
         "name": "SWE-bench Pro",
         "focus": "agent",
@@ -329,8 +326,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-2-1",
@@ -342,8 +340,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. reasoning_effort vacío. compute_effort=high, no se usa como esfuerzo. Tareas medidas: 89."
+        },
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -369,6 +368,121 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "xhigh",
+        "column": false,
+        "score": {
+          "value": 57.58,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-01",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo xhigh. 330 ensayos. Accuracy 57.58 ± 3.31. No es la fila de la columna.",
+          "interval": {
+            "low": 54.269999999999996,
+            "high": 60.89
+          }
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 57.27,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-01",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 57.27 ± 3.83. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 53.440000000000005,
+            "high": 61.1
+          }
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "high",
+        "column": false,
+        "score": {
+          "value": 54.85,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-01",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo high. 330 ensayos. Accuracy 54.85 ± 3.41. No es la fila de la columna.",
+          "interval": {
+            "low": 51.44,
+            "high": 58.260000000000005
+          }
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "medium",
+        "column": false,
+        "score": {
+          "value": 53.94,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-01",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo medium. 330 ensayos. Accuracy 53.94 ± 3.39. No es la fila de la columna.",
+          "interval": {
+            "low": 50.55,
+            "high": 57.33
+          }
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "low",
+        "column": false,
+        "score": {
+          "value": 43.33,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-01",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo low. 330 ensayos. Accuracy 43.33 ± 3.61. No es la fila de la columna.",
+          "interval": {
+            "low": 39.72,
+            "high": 46.94
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 99.1,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-07",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. Claude Code, esfuerzo high. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 98.6,
+            "high": 99.6
+          }
         }
       }
     ],
@@ -467,19 +581,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 65.76,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-11-09",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort max. Accuracy **65.8%** ± 2.8%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -490,6 +591,26 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 65.76,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-11-09",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 65.76 ± 2.85. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 62.910000000000004,
+            "high": 68.61
+          }
         }
       }
     ],
@@ -597,8 +718,9 @@
           "evidence": "verified",
           "source": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
           "asOf": "2026-02-17",
-          "method": "Tablero Verified, agente mini-SWE-agent, effort high. Datos CC BY-NC 4.0."
-        }
+          "method": "Tablero Verified, agente mini-SWE-agent, effort high. Datos CC BY-NC 4.0. El JSON oficial marca reasoning_effort high."
+        },
+        "effort": "high"
       },
       {
         "id": "livecodebench",
@@ -610,8 +732,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench. La fila es Claude Haiku 4.5 (Thinking)."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. Sin reasoning_effort. La fila es la variante Thinking."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-2-1",
@@ -623,12 +746,13 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2. La fila es Claude Haiku 4.5 (Thinking)."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Sin reasoning_effort. Tareas medidas: 89. La fila es la variante Thinking."
+        },
+        "column": true
       },
       {
-        "id": "swe-bench-pro",
-        "name": "SWE-bench Pro",
+        "id": "swe-bench-pro-v1",
+        "name": "SWE-bench Pro v1",
         "focus": "agent",
         "score": {
           "value": 39.45,
@@ -636,8 +760,9 @@
           "evidence": "verified",
           "source": "https://labs.scale.com/leaderboard/swe_bench_pro",
           "asOf": "2026-12-08",
-          "method": "Tablero público de Scale. Fila claude-4-5-haiku, 39,45 % ± 3,55, arnés SWE-Agent. Leído el 8 dic 2026."
-        }
+          "method": "Tablero público de Scale. Fila claude-4-5-haiku, 39,45 % ± 3,55, arnés SWE-Agent. Leído el 8 dic 2026. El conjunto público anterior. No entra en la columna: esa celda es la variante Full de V2, y Haiku 4.5 no tiene fila ahí."
+        },
+        "column": false
       }
     ],
     "referenceProviderId": "openrouter",
@@ -723,19 +848,6 @@
     },
     "benchmarks": [
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 40,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-10-07",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort max. Accuracy **40.0%** ± 3.6%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -746,6 +858,45 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 40,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-10-07",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 40 ± 3.61. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 36.39,
+            "high": 43.61
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 87.23,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-08",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. mini-swe-agent, esfuerzo high. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 84.87,
+            "high": 89.59
+          }
         }
       }
     ],
@@ -824,19 +975,6 @@
     "intelligence": null,
     "benchmarks": [
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 23.64,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-05-28",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort max. Accuracy **23.6%** ± 3.6%."
-        }
-      },
-      {
         "id": "swe-bench-verified",
         "name": "SWE-bench Verified",
         "focus": "agent",
@@ -846,8 +984,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
           "asOf": "2026-09-01",
-          "method": "VALS, Mini-SWE-agent, 1 sep 2026. La misma página tiene otra fila de este modelo con Claude Code: 85,80."
-        }
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "swe-bench-pro",
@@ -872,8 +1011,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo. Tareas medidas: 89."
+        },
+        "column": true
       },
       {
         "id": "livecodebench",
@@ -885,8 +1025,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -899,7 +1040,8 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -974,6 +1116,53 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo low. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "swe-bench-verified",
+        "name": "SWE-bench Verified",
+        "focus": "agent",
+        "column": false,
+        "score": {
+          "value": 85.8,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. Arnés de la fila: Claude Code. Sin reasoning_effort. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-2-1",
+        "name": "Terminal-Bench 2.1",
+        "focus": "debugging",
+        "column": false,
+        "score": {
+          "value": 69.66,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01",
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. Arnés de la fila: Claude Code. Sin reasoning_effort. Tareas medidas: 89. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 23.64,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-05-28",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 23.64 ± 3.59. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 20.05,
+            "high": 27.23
+          }
         }
       }
     ],
@@ -1072,19 +1261,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 65.76,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-22",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort max. Accuracy **65.8%** ± 3.1%."
-        }
-      },
-      {
         "id": "swe-bench-pro",
         "name": "SWE-bench Pro",
         "focus": "agent",
@@ -1107,8 +1283,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. reasoning_effort vacío. compute_effort=high, no se usa como esfuerzo. Tareas medidas: 89."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -1121,7 +1298,8 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas."
-        }
+        },
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -1134,6 +1312,25 @@
           "source": "https://onyx.app/best-llm-for-coding",
           "asOf": "2026-10-13",
           "method": "DeepSWE v1.1, marcado por Onyx como cifra del laboratorio. No sustituye una prueba que ya estaba."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 65.76,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-22",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 65.76 ± 3.11. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 62.650000000000006,
+            "high": 68.87
+          }
         }
       }
     ],
@@ -1234,8 +1431,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
           "asOf": "2026-09-01",
-          "method": "VALS, Mini-SWE-agent, 1 sep 2026."
-        }
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -1260,8 +1458,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-2-1",
@@ -1273,8 +1472,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1, 1 oct 2026."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo. Tareas medidas: 89."
+        },
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -1371,13 +1571,14 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 77.33,
+          "value": 79.6,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -1390,19 +1591,6 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-08-19",
           "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
-      },
-      {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 12.12,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-06-30",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort max. Accuracy **12.1%** ± 3.0%."
         }
       },
       {
@@ -1428,8 +1616,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo. Tareas medidas: 89."
+        },
+        "column": true
       },
       {
         "id": "livecodebench",
@@ -1441,8 +1630,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. reasoning_effort vacío. compute_effort=max, no se usa como esfuerzo."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -1455,7 +1645,8 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -1530,6 +1721,44 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo low. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 12.12,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-06-30",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 12.12 ± 3. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 9.12,
+            "high": 15.12
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "xhigh",
+        "column": true,
+        "score": {
+          "value": 93.15,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-07",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. Claude Code, esfuerzo xhigh. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 91.44,
+            "high": 94.86
+          }
         }
       }
     ],
@@ -1628,19 +1857,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 63.94,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-28",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort max. Accuracy **63.9%** ± 3.0%."
-        }
-      },
-      {
         "id": "swe-bench-pro",
         "name": "SWE-bench Pro",
         "focus": "agent",
@@ -1663,8 +1879,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. reasoning_effort vacío. compute_effort=high, no se usa como esfuerzo. Tareas medidas: 89."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -1677,6 +1894,45 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas."
+        },
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 63.94,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-28",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 63.94 ± 3. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 60.94,
+            "high": 66.94
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "xhigh",
+        "column": true,
+        "score": {
+          "value": 95.79,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-12",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. mini-swe-agent, esfuerzo xhigh. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 94.49,
+            "high": 97.09
+          }
         }
       }
     ],
@@ -1760,13 +2016,15 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 75.56,
+          "value": 78,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Esfuerzo xhigh."
+        },
+        "effort": "xhigh",
+        "column": true
       },
       {
         "id": "livecodebench",
@@ -1778,8 +2036,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench. En la página figura como GPT 5.3 Codex."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. Esfuerzo xhigh."
+        },
+        "effort": "xhigh",
+        "column": true
       }
     ],
     "referenceProviderId": "openrouter",
@@ -1861,13 +2121,15 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 66.44,
+          "value": 69.8,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Esfuerzo high."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -1892,8 +2154,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. Esfuerzo high."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench-2-1",
@@ -1905,8 +2169,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1, 1 oct 2026."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo high. Tareas medidas: 89."
+        },
+        "effort": "high",
+        "column": true
       }
     ],
     "referenceProviderId": "openrouter",
@@ -1996,13 +2262,15 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 92.22,
+          "value": 93,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Esfuerzo max."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -2015,19 +2283,6 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-08-19",
           "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
-      },
-      {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 17.58,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-06-26",
-          "method": "Tablero oficial 4.1, agente Codex, effort max. Accuracy **17.6%** ± 2.9%."
         }
       },
       {
@@ -2053,8 +2308,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo max. Tareas medidas: 89."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -2067,7 +2324,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -2142,6 +2401,25 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo low. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 17.58,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-06-26",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 17.58 ± 2.91. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 14.669999999999998,
+            "high": 20.49
+          }
         }
       }
     ],
@@ -2224,13 +2502,15 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 95.78,
+          "value": 96.2,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Esfuerzo max."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -2243,19 +2523,6 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-08-19",
           "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
-      },
-      {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 38.48,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-06-26",
-          "method": "Tablero oficial 4.1, agente Codex, effort max. Accuracy **38.5%** ± 3.8%."
         }
       },
       {
@@ -2281,8 +2548,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo max. Tareas medidas: 89."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "livecodebench",
@@ -2294,8 +2563,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. Esfuerzo max."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -2308,7 +2579,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -2383,6 +2656,44 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo low. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 38.48,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-06-26",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 38.48 ± 3.83. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 34.65,
+            "high": 42.309999999999995
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "xhigh",
+        "column": true,
+        "score": {
+          "value": 95.5,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-07",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. Codex, esfuerzo xhigh. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 94.1,
+            "high": 96.9
+          }
         }
       }
     ],
@@ -2482,19 +2793,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 59.7,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-03",
-          "method": "Tablero oficial 4.1, agente Codex, effort xhigh. Accuracy **59.7%** ± 2.7%."
-        }
-      },
-      {
         "id": "terminal-bench-2-1",
         "name": "Terminal-Bench 2.1",
         "focus": "debugging",
@@ -2504,8 +2802,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo max. Tareas medidas: 89."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -2518,7 +2818,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas."
-        }
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -2606,6 +2908,120 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo low. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 60.3,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-03",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 60.3 ± 2.82. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 57.48,
+            "high": 63.12
+          }
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "high",
+        "column": false,
+        "score": {
+          "value": 60,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-03",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo high. 330 ensayos. Accuracy 60 ± 2.79. No es la fila de la columna.",
+          "interval": {
+            "low": 57.21,
+            "high": 62.79
+          }
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "xhigh",
+        "column": false,
+        "score": {
+          "value": 59.7,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-03",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo xhigh. 330 ensayos. Accuracy 59.7 ± 2.69. No es la fila de la columna.",
+          "interval": {
+            "low": 57.010000000000005,
+            "high": 62.39
+          }
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "medium",
+        "column": false,
+        "score": {
+          "value": 55.15,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-03",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo medium. 330 ensayos. Accuracy 55.15 ± 2.66. No es la fila de la columna.",
+          "interval": {
+            "low": 52.489999999999995,
+            "high": 57.81
+          }
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "low",
+        "column": false,
+        "score": {
+          "value": 50.91,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-03",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo low. 330 ensayos. Accuracy 50.91 ± 2.79. No es la fila de la columna.",
+          "interval": {
+            "low": 48.12,
+            "high": 53.699999999999996
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 96.9,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-07",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. Codex, esfuerzo high. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 95.8,
+            "high": 98
+          }
         }
       }
     ],
@@ -2706,19 +3122,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 15.15,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-22",
-          "method": "Tablero oficial 4.1, agente Codex, effort max. Accuracy **15.2%** ± 2.7%."
-        }
-      },
-      {
         "id": "terminal-bench-2-1",
         "name": "Terminal-Bench 2.1",
         "focus": "debugging",
@@ -2728,8 +3131,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1, 1 oct 2026."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo max. Tareas medidas: 89."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -2742,6 +3147,27 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "effort": "max",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 15.15,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-22",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 15.15 ± 2.66. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 12.49,
+            "high": 17.810000000000002
+          }
         }
       }
     ],
@@ -2828,19 +3254,6 @@
     },
     "benchmarks": [
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 50.3,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-22",
-          "method": "Tablero oficial 4.1, agente Codex, effort max. Accuracy **50.3%** ± 3.2%."
-        }
-      },
-      {
         "id": "terminal-bench-2-1",
         "name": "Terminal-Bench 2.1",
         "focus": "debugging",
@@ -2850,8 +3263,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1, 1 oct 2026."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo max. Tareas medidas: 89."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -2864,6 +3279,27 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "effort": "max",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 50.3,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-22",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 50.3 ± 3.23. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 47.07,
+            "high": 53.529999999999994
+          }
         }
       }
     ],
@@ -2950,19 +3386,6 @@
     },
     "benchmarks": [
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 60.91,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-29",
-          "method": "Tablero oficial 4.1, agente Codex, effort max. Accuracy **60.9%** ± 3.0%."
-        }
-      },
-      {
         "id": "deepswe-1.1",
         "name": "DeepSWE 1.1",
         "focus": "agent",
@@ -2986,6 +3409,46 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "effort": "max",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 60.91,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-29",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 60.91 ± 2.97. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 57.94,
+            "high": 63.879999999999995
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "xhigh",
+        "column": true,
+        "score": {
+          "value": 96.11,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-07",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. mini-swe-agent, esfuerzo xhigh. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 94.87,
+            "high": 97.35
+          }
         }
       }
     ],
@@ -3084,19 +3547,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 53.33,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-10-26",
-          "method": "Tablero oficial 4.1, agente Codex, effort max. Accuracy **53.3%** ± 3.1%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -3107,6 +3557,27 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "effort": "max",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 53.33,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-10-26",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 53.33 ± 3.09. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 50.239999999999995,
+            "high": 56.42
+          }
         }
       }
     ],
@@ -3206,19 +3677,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 62.12,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-11-17",
-          "method": "Tablero oficial 4.1, agente Codex, effort max. Accuracy **62.1%** ± 2.3%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -3229,6 +3687,27 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "effort": "max",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 62.12,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-11-17",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 62.12 ± 2.3. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 59.82,
+            "high": 64.42
+          }
         }
       }
     ],
@@ -3328,19 +3807,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 61.52,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-11-17",
-          "method": "Tablero oficial 4.1, agente Codex, effort max. Accuracy **61.5%** ± 2.8%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -3351,6 +3817,27 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "effort": "max",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 61.52,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-11-17",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Codex. Esfuerzo max. 330 ensayos. Accuracy 61.52 ± 2.75. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 58.77,
+            "high": 64.27000000000001
+          }
         }
       }
     ],
@@ -3445,8 +3932,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
           "asOf": "2026-09-01",
-          "method": "VALS, Mini-SWE-agent, 1 sep 2026."
-        }
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Esfuerzo high."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "livecodebench",
@@ -3458,8 +3947,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. Esfuerzo high."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench-2-1",
@@ -3471,8 +3962,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1, 1 oct 2026."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo high. Tareas medidas: 89."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -3485,7 +3978,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -3515,6 +4010,44 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo medium. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 18.18,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-02",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente mini-SWE-agent. Esfuerzo high. 330 ensayos. Accuracy 18.18 ± 3.36. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 14.82,
+            "high": 21.54
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 94.86,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-07",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. mini-swe-agent, esfuerzo high. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 93.4,
+            "high": 96.32
+          }
         }
       }
     ],
@@ -3614,19 +4147,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 55.45,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-30",
-          "method": "Tablero oficial 4.1, agente Antigravity CLI, effort high. Accuracy **55.5%** ± 2.8%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -3637,7 +4157,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas."
-        }
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -3662,7 +4184,47 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1, 1 oct 2026."
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo high. La fila no trae token_tasks_measured."
+        },
+        "effort": "high",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 55.45,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-30",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Antigravity CLI. Esfuerzo high. 330 ensayos. Accuracy 55.45 ± 2.85. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 52.6,
+            "high": 58.300000000000004
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 99.22,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-14",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. mini-swe-agent, esfuerzo high. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 98.77,
+            "high": 99.67
+          }
         }
       }
     ],
@@ -3761,19 +4323,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 64.55,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-10-28",
-          "method": "Tablero oficial 4.1, agente Antigravity CLI, effort high. Accuracy **64.5%** ± 3.2%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -3784,6 +4333,27 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "effort": "high",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 64.55,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-10-28",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Antigravity CLI. Esfuerzo high. 330 ensayos. Accuracy 64.55 ± 3.23. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 61.32,
+            "high": 67.78
+          }
         }
       }
     ],
@@ -3883,19 +4453,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 56.36,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-11-12",
-          "method": "Tablero oficial 4.1, agente Antigravity CLI, effort high. Accuracy **56.4%** ± 3.0%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -3906,6 +4463,27 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        },
+        "effort": "xhigh",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 56.36,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-11-12",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Antigravity CLI. Esfuerzo high. 330 ensayos. Accuracy 56.36 ± 2.97. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 53.39,
+            "high": 59.33
+          }
         }
       }
     ],
@@ -4004,19 +4582,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 61.21,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-11-18",
-          "method": "Tablero oficial 4.1, agente Antigravity CLI, effort xhigh. Accuracy **61.2%** ± 2.8%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -4027,6 +4592,25 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "xhigh",
+        "column": true,
+        "score": {
+          "value": 61.21,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-11-18",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Antigravity CLI. Esfuerzo xhigh. 330 ensayos. Accuracy 61.21 ± 2.85. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 58.36,
+            "high": 64.06
+          }
         }
       }
     ],
@@ -4109,13 +4693,15 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 85.11,
+          "value": 86.6,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Esfuerzo high. Tareas medidas: 499."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -4131,19 +4717,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 12.42,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-07-16",
-          "method": "Tablero oficial 4.1, agente Grok Build, effort high. Accuracy **12.4%** ± 2.6%."
-        }
-      },
-      {
         "id": "livecodebench",
         "name": "LiveCodeBench",
         "focus": "generation",
@@ -4153,8 +4726,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. Esfuerzo high."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench-2-1",
@@ -4166,8 +4741,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1, 1 oct 2026."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo high. Tareas medidas: 89."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -4180,7 +4757,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -4195,6 +4774,25 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo high. Esta fila es la de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 12.42,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-07-16",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Grok Build. Esfuerzo high. 330 ensayos. Accuracy 12.42 ± 2.62. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 9.8,
+            "high": 15.04
+          }
         }
       }
     ],
@@ -4284,13 +4882,15 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 95.11,
+          "value": 95.6,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Esfuerzo high."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -4306,19 +4906,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 19.7,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-08-12",
-          "method": "Tablero oficial 4.1, agente Grok Build, effort high. Accuracy **19.7%** ± 3.1%."
-        }
-      },
-      {
         "id": "livecodebench",
         "name": "LiveCodeBench",
         "focus": "generation",
@@ -4328,8 +4915,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. Esfuerzo high."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench-2-1",
@@ -4341,8 +4930,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo high. Tareas medidas: 89."
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -4355,7 +4946,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "effort": "high",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -4415,6 +5008,25 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo low. No es la fila de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "high",
+        "column": true,
+        "score": {
+          "value": 19.7,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-08-12",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Grok Build. Esfuerzo high. 330 ensayos. Accuracy 19.7 ± 3.09. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 16.61,
+            "high": 22.79
+          }
         }
       }
     ],
@@ -4514,19 +5126,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 38.79,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-21",
-          "method": "Tablero oficial 4.1, agente Grok Build, effort xhigh. Accuracy **38.8%** ± 3.6%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -4537,7 +5136,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas."
-        }
+        },
+        "effort": "xhigh",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -4562,7 +5163,28 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1, 1 oct 2026."
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Esfuerzo xhigh. Tareas medidas: 89."
+        },
+        "effort": "xhigh",
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "xhigh",
+        "column": true,
+        "score": {
+          "value": 38.79,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-21",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Grok Build. Esfuerzo xhigh. 330 ensayos. Accuracy 38.79 ± 3.59. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 35.2,
+            "high": 42.379999999999995
+          }
         }
       }
     ],
@@ -4653,13 +5275,14 @@
         "name": "SWE-bench Verified",
         "focus": "agent",
         "score": {
-          "value": 92.67,
+          "value": 93.4,
           "unit": "percent",
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-08-19",
-          "method": "Fila de leaderboard en VALS, vía ULTRABENCH."
-        }
+          "asOf": "2026-09-01",
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Sin reasoning_effort."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -4675,19 +5298,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 23.03,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-07-16",
-          "method": "Tablero oficial 4.1, agente Claude Code, effort max. Accuracy **23.0%** ± 3.7%."
-        }
-      },
-      {
         "id": "terminal-bench-2-1",
         "name": "Terminal-Bench 2.1",
         "focus": "debugging",
@@ -4697,8 +5307,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, Terminus 2, pass@1."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Sin reasoning_effort. Tareas medidas: 89."
+        },
+        "column": true
       },
       {
         "id": "livecodebench",
@@ -4710,8 +5321,10 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/lcb",
           "asOf": "2026-09-01",
-          "method": "VALS, LiveCodeBench, 1 sep 2026."
-        }
+          "method": "VALS LiveCodeBench, 1 sep 2026. La fila no trae arnés. Esfuerzo max."
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -4724,7 +5337,9 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS, mini-swe-agent, media de tres pasadas, 7 dic 2026."
-        }
+        },
+        "effort": "max",
+        "column": true
       },
       {
         "id": "deepswe-1.1",
@@ -4739,6 +5354,44 @@
           "source": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22",
           "method": "Datacurve, mini-swe-agent, pass@1, 113 tareas, 4 pasadas, esfuerzo max. Esta fila es la de la columna."
+        }
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 23.03,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-07-16",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente Claude Code. Esfuerzo max. 330 ensayos. Accuracy 23.03 ± 3.73. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta.",
+          "interval": {
+            "low": 19.3,
+            "high": 26.76
+          }
+        }
+      },
+      {
+        "id": "swe-bench-pro",
+        "name": "SWE-bench Pro",
+        "focus": "agent",
+        "effort": "max",
+        "column": true,
+        "score": {
+          "value": 97.7,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-07",
+          "method": "Scale SWE-bench Pro V2, variante Full, 642 tareas. Leído el 8 dic 2026. mini-swe-agent, esfuerzo max. No es la variante Hard ni el tablero v1.",
+          "interval": {
+            "low": 96.8,
+            "high": 98.6
+          }
         }
       }
     ],
@@ -5064,8 +5717,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
           "asOf": "2026-09-01",
-          "method": "VALS, harness Cursor CLI, 1 sep 2026."
-        }
+          "method": "VALS SWE-bench Verified, 1 sep 2026. Arnés de la fila: Cursor CLI. Sin reasoning_effort."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -5090,8 +5744,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS, harness Cursor CLI, 1 oct 2026."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. Arnés de la fila: Cursor CLI. Sin reasoning_effort. La fila no trae token_tasks_measured."
+        },
+        "column": true
       }
     ],
     "referenceProviderId": "sin-openrouter",
@@ -5429,19 +6084,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 11.82,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-11-16",
-          "method": "Tablero oficial 4.1, agente mini-swe-agent, effort none. Accuracy **11.8%** ± 2.8%."
-        }
-      },
-      {
         "id": "terminal-bench-4-0",
         "name": "Terminal-Bench 4.0",
         "focus": "debugging",
@@ -5452,6 +6094,25 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS mide Hy4 Flash con mini-swe-agent. No es la latencia del endpoint Free."
+        },
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "column": true,
+        "score": {
+          "value": 11.82,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-11-16",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente mini-swe-agent. Sin reasoning_effort. 330 ensayos. Accuracy 11.82 ± 2.85. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta. No es la latencia del endpoint Free.",
+          "interval": {
+            "low": 8.97,
+            "high": 14.67
+          }
         }
       }
     ],
@@ -5689,19 +6350,6 @@
         }
       },
       {
-        "id": "terminal-bench-4-1",
-        "name": "Terminal-Bench 4.1",
-        "focus": "debugging",
-        "score": {
-          "value": 16.06,
-          "unit": "percent",
-          "evidence": "verified",
-          "source": "https://www.tbench.ai/leaderboard",
-          "asOf": "2026-09-22",
-          "method": "Tablero oficial 4.1, agente mini-swe-agent, effort none. Accuracy **16.1%** ± 3.4%."
-        }
-      },
-      {
         "id": "terminal-bench-2-1",
         "name": "Terminal-Bench 2.1",
         "focus": "debugging",
@@ -5711,8 +6359,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS mide MiMo V2.6 Flash con Terminus 2. No es la latencia del endpoint Free."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Sin reasoning_effort. Tareas medidas: 89. No es la latencia del endpoint Free."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench-4-0",
@@ -5725,6 +6374,25 @@
           "source": "https://www.vals.ai/benchmarks/terminal-bench-4",
           "asOf": "2026-12-07",
           "method": "VALS mide MiMo V2.6 Flash con mini-swe-agent. No es la latencia del endpoint Free."
+        },
+        "column": true
+      },
+      {
+        "id": "terminal-bench-4-1",
+        "name": "Terminal-Bench 4.1",
+        "focus": "debugging",
+        "column": true,
+        "score": {
+          "value": 16.06,
+          "unit": "percent",
+          "evidence": "verified",
+          "source": "https://www.tbench.ai/leaderboard",
+          "asOf": "2026-09-22",
+          "method": "Tablero oficial Terminal-Bench 4.1. Agente mini-swe-agent. Sin reasoning_effort. 330 ensayos. Accuracy 16.06 ± 3.36. Esta fila es la de la columna: el esfuerzo más alto, no la cifra más alta. No es la latencia del endpoint Free.",
+          "interval": {
+            "low": 12.7,
+            "high": 19.419999999999998
+          }
         }
       }
     ],
@@ -5830,8 +6498,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/swebench",
           "asOf": "2026-09-01",
-          "method": "VALS mide Nemotron 3.5 Lightning con Mini-SWE-agent, 1 sep 2026. No es la latencia del endpoint Free."
-        }
+          "method": "VALS SWE-bench Verified, 1 sep 2026. La fila no trae arnés; el tablero usa mini-swe-agent por defecto. Sin reasoning_effort. VALS mide Nemotron 3.5 Lightning. No es la latencia del endpoint Free."
+        },
+        "column": true
       },
       {
         "id": "terminal-bench",
@@ -5856,8 +6525,9 @@
           "evidence": "verified",
           "source": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01",
-          "method": "VALS mide Nemotron 3.5 Lightning con Terminus 2. No es la latencia del endpoint Free."
-        }
+          "method": "VALS Terminal-Bench 2.1, 1 oct 2026. La fila no trae arnés; el metadata del tablero dice Terminus 2. Sin reasoning_effort. Tareas medidas: 89. No es la latencia del endpoint Free."
+        },
+        "column": true
       }
     ],
     "referenceProviderId": "opencode-free",

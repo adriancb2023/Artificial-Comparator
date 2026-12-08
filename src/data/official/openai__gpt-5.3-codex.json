@@ -1,0 +1,66 @@
+{
+  "catalogId": "openai/gpt-5.3-codex",
+  "name": "GPT-5.3-Codex",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-3-codex",
+      "intelligence": null,
+      "inputUsdPerMillion": 1.75,
+      "outputUsdPerMillion": 14,
+      "publishedBlendUsd": 1.8725,
+      "outputTokensPerSec": 81.1577540589508,
+      "ttftSeconds": 44.0812355932127,
+      "contextTokens": 400000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "SWE-bench Verified",
+          "score": 78.00,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "LiveCodeBench",
+          "score": 87.31,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+          "asOf": "2026-09-01"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

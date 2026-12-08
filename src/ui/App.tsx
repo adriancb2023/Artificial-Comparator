@@ -22,7 +22,7 @@ import { parseOptionalNumber } from "./format";
 
 type Mode = "table" | "compare" | "duel" | "flow" | "methodology";
 
-function withCap(current: FilterState, text: string, key: "maxCostUsd" | "maxTtftMs" | "maxDurationSec"): FilterState {
+function withCap(current: FilterState, text: string, key: "maxTtftSeconds"): FilterState {
   const trimmed = text.trim();
   const parsed = parseOptionalNumber(text);
   if (trimmed !== "" && parsed === null) {
@@ -34,7 +34,7 @@ function withCap(current: FilterState, text: string, key: "maxCostUsd" | "maxTtf
 export function App() {
   const [mode, setMode] = useState<Mode>("table");
   const [filters, setFilters] = useState<FilterState>(INITIAL_FILTERS);
-  const [sort, setSort] = useState<SortKey>("cost");
+  const [sort, setSort] = useState<SortKey>("name");
   const [direction, setDirection] = useState<SortDirection>("asc");
   const [taskSize, setTaskSize] = useState<TaskSize>("medium");
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
@@ -48,9 +48,7 @@ export function App() {
     code: firstId,
     debug: firstId,
   });
-  const [maxCostText, setMaxCostText] = useState("");
   const [maxTtftText, setMaxTtftText] = useState("");
-  const [maxDurationText, setMaxDurationText] = useState("");
 
   const task = TASKS[taskSize];
   const rows = applyQuery(catalog, filters, sort, direction);
@@ -71,9 +69,7 @@ export function App() {
 
   function resetFilters() {
     setFilters(INITIAL_FILTERS);
-    setMaxCostText("");
     setMaxTtftText("");
-    setMaxDurationText("");
   }
 
   function onToggle(id: string) {
@@ -92,7 +88,7 @@ export function App() {
       <header className="top">
         <div>
           <h1>Comparador de código</h1>
-          <p>Qué modelo usar en cada subagente, con el coste de OpenRouter para el tamaño de tarea elegido.</p>
+          <p>Las cifras salen del JSON oficial de cada modelo. Si el dato no está, la celda dice No publicado.</p>
         </div>
         <nav className="nav" aria-label="Vistas">
           <button type="button" className={mode === "table" ? "chip-active" : undefined} onClick={() => setMode("table")}>Catálogo</button>
@@ -108,7 +104,7 @@ export function App() {
           selected.length < 2 ? (
             <p className="empty">Marca al menos dos modelos en el catálogo.</p>
           ) : (
-            <CompareView models={selected} task={task} onBack={() => setMode("table")} />
+            <CompareView models={selected} onBack={() => setMode("table")} />
           )
         ) : null}
         {mode === "duel" ? (
@@ -116,7 +112,6 @@ export function App() {
             models={catalog}
             leftId={duelLeft}
             rightId={duelRight}
-            task={task}
             onLeft={setDuelLeft}
             onRight={setDuelRight}
             onSwap={() => {
@@ -141,24 +136,14 @@ export function App() {
               taskSize={taskSize}
               count={rows.length}
               total={catalog.length}
-              maxCostText={maxCostText}
               maxTtftText={maxTtftText}
-              maxDurationText={maxDurationText}
               onLicense={(license) => setFilters({ ...filters, license })}
               onSurface={(surface) => setFilters({ ...filters, surface })}
               onModality={(modality) => setFilters({ ...filters, modality })}
               onMinContext={(minContextTokens) => setFilters({ ...filters, minContextTokens })}
-              onMaxCostText={(text) => {
-                setMaxCostText(text);
-                setFilters((current) => withCap(current, text, "maxCostUsd"));
-              }}
               onMaxTtftText={(text) => {
                 setMaxTtftText(text);
-                setFilters((current) => withCap(current, text, "maxTtftMs"));
-              }}
-              onMaxDurationText={(text) => {
-                setMaxDurationText(text);
-                setFilters((current) => withCap(current, text, "maxDurationSec"));
+                setFilters((current) => withCap(current, text, "maxTtftSeconds"));
               }}
               onSort={(key) => {
                 setSort(key);
@@ -178,7 +163,6 @@ export function App() {
                 models={rows}
                 selectedIds={selectedIds}
                 detailId={detailId}
-                task={task}
                 sort={sort}
                 direction={direction}
                 onSort={onHeaderSort}

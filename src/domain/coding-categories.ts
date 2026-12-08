@@ -1,3 +1,4 @@
+import { codingPublished, hasOfficial, isCodingColumn } from "./official";
 import type { Model } from "./schema";
 
 export const CODING_CATEGORIES = [
@@ -6,12 +7,6 @@ export const CODING_CATEGORIES = [
     benchmarkId: "swe-bench-verified",
     label: "Ing. software",
     title: "Mejor en ingeniería de software. SWE-bench Verified.",
-  },
-  {
-    sort: "humanEval",
-    benchmarkId: "humaneval",
-    label: "Generar código",
-    title: "Mejor para generación de código. HumanEval.",
   },
   {
     sort: "liveCode",
@@ -29,7 +24,7 @@ export const CODING_CATEGORIES = [
     sort: "swePro",
     benchmarkId: "swe-bench-pro",
     label: "Ing. difícil",
-    title: "Ingeniería de software más difícil. SWE-bench Pro.",
+    title: "SWE-bench Pro, variante full. La variante hard no entra en esta celda.",
   },
   {
     sort: "deepSwe",
@@ -66,6 +61,9 @@ export function independentBenchmark(model: Model, benchmarkId: string) {
 }
 
 export function categoryScore(model: Model, sort: string): number | null {
+  if (isCodingColumn(sort) && hasOfficial(model.id)) {
+    return codingPublished(model.id, sort)?.score ?? null;
+  }
   const category = CODING_CATEGORIES.find((item) => item.sort === sort);
   if (category === undefined) {
     return null;

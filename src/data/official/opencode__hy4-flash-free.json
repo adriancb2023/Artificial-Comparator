@@ -1,0 +1,189 @@
+{
+  "catalogId": "opencode/hy4-flash-free",
+  "name": "Hy4 flash Free",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://opencode.ai/zen/v1/models",
+      "intelligence": null,
+      "inputUsdPerMillion": 0,
+      "outputUsdPerMillion": 0,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": 1048576,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "high",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+      "intelligence": 24,
+      "inputUsdPerMillion": 0.07,
+      "outputUsdPerMillion": 0.28,
+      "publishedBlendUsd": 0.0442,
+      "outputTokensPerSec": 152,
+      "ttftSeconds": null,
+      "contextTokens": 1048576,
+      "benchmarks": [
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1329,
+          "unit": null,
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 35.20,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 7.61,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 61.0,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 31.0,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 20.0,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 17.8,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 17.9,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 17.2,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 17.2,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 4.3,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/tencent-hy4-flash",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 15.15,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "pageLabel": "none",
+      "sourceUrl": "https://www.tbench.ai/leaderboard",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 11.8,
+          "unit": "percent",
+          "pageLabel": "none",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

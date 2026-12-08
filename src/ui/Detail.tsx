@@ -1,18 +1,75 @@
-import { headline } from "../domain/metrics";
+import { officialModel, referenceEffortIndex, referenceSheet } from "../domain/official";
+import type { OfficialBenchmark, OfficialEffort } from "../domain/official";
 import type { Model } from "../domain/schema";
-import { Evidence, Missing } from "./Evidence";
-import {
-  focusLabel,
-  formatMeasurement,
-  formatNumber,
-  licenseLabel,
-  surfaceLabel,
-  modalityInLabel,
-  modalityOutLabel,
-} from "./format";
+import { licenseLabel, surfaceLabel, modalityInLabel, modalityOutLabel } from "./format";
+import { PublishedFigure } from "./Published";
+
+function EffortFacts(props: { effort: OfficialEffort | null }) {
+  const effort = props.effort;
+  return (
+    <dl className="facts">
+      <div>
+        <dt>Inteligencia</dt>
+        <dd>
+          <PublishedFigure value={effort?.intelligence ?? null} kind="index" />
+        </dd>
+      </div>
+      <div>
+        <dt>TTFT</dt>
+        <dd>
+          <PublishedFigure value={effort?.ttftSeconds ?? null} kind="seconds" />
+        </dd>
+      </div>
+      <div>
+        <dt>Contexto</dt>
+        <dd>
+          <PublishedFigure value={effort?.contextTokens ?? null} kind="tokens" />
+        </dd>
+      </div>
+      <div>
+        <dt>Entrada</dt>
+        <dd>
+          <PublishedFigure value={effort?.inputUsdPerMillion ?? null} kind="usd-per-million" />
+        </dd>
+      </div>
+      <div>
+        <dt>Salida</dt>
+        <dd>
+          <PublishedFigure value={effort?.outputUsdPerMillion ?? null} kind="usd-per-million" />
+        </dd>
+      </div>
+    </dl>
+  );
+}
+
+function BenchmarkItem(props: { benchmark: OfficialBenchmark }) {
+  const benchmark = props.benchmark;
+  return (
+    <>
+      <strong>
+        {benchmark.name}
+        {benchmark.variant ? ` · ${benchmark.variant}` : ""}
+      </strong>
+      <PublishedFigure value={benchmark.score} kind="score" scoreUnit={benchmark.unit} />
+      {benchmark.harness ? <span className="meta">{benchmark.harness}</span> : null}
+      {benchmark.pageLabel ? <span className="meta">{benchmark.pageLabel}</span> : null}
+      {benchmark.sourceUrl ? (
+        <a href={benchmark.sourceUrl} target="_blank" rel="noreferrer">
+          Fuente
+        </a>
+      ) : null}
+      {benchmark.asOf ? <span className="meta">{benchmark.asOf}</span> : null}
+    </>
+  );
+}
 
 export function Detail(props: { model: Model; onClose: () => void }) {
-  const metrics = headline(props.model);
+  const record = officialModel(props.model.id);
+  const sheet = referenceSheet(props.model.id);
+  const referenceIndex = referenceEffortIndex(props.model.id);
+  const referenceEffort =
+    record !== undefined && referenceIndex !== null ? (record.efforts[referenceIndex] ?? null) : null;
+
   return (
     <section className="panel" aria-label={`Detalle de ${props.model.name}`}>
       <div className="panel-head">
@@ -25,146 +82,51 @@ export function Detail(props: { model: Model; onClose: () => void }) {
         {props.model.creator}. {licenseLabel(props.model.license)}.{" "}
         {props.model.surfaces.map(surfaceLabel).join(", ")}.
       </p>
-      <dl className="facts">
-        <div>
-          <dt>Inteligencia</dt>
-          <dd>
-            {props.model.intelligence === null ? <Missing /> : (
-              <>
-                {formatMeasurement(props.model.intelligence)}{" "}
-                <Evidence kind={props.model.intelligence.evidence} />
-              </>
-            )}
-          </dd>
-        </div>
-        <div>
-          <dt>Coste por tarea</dt>
-          <dd>
-            {metrics.cost === null ? <Missing /> : (
-              <>
-                {formatMeasurement(metrics.cost)} <Evidence kind="derived" />
-              </>
-            )}
-          </dd>
-        </div>
-        <div>
-          <dt>Tiempo por tarea</dt>
-          <dd>
-            {metrics.duration === null ? <Missing /> : (
-              <>
-                {formatMeasurement(metrics.duration)} <Evidence kind="derived" />
-              </>
-            )}
-          </dd>
-        </div>
-        <div>
-          <dt>TTFT del proveedor de referencia</dt>
-          <dd>
-            {metrics.provider.ttftMs === null ? <Missing /> : (
-              <>
-                {formatMeasurement(metrics.provider.ttftMs)}{" "}
-                <Evidence kind={metrics.provider.ttftMs.evidence} />
-              </>
-            )}
-          </dd>
-        </div>
-        <div>
-          <dt>Contexto</dt>
-          <dd>
-            {props.model.contextTokens === null ? <Missing /> : (
-              <>
-                {formatMeasurement(props.model.contextTokens)}{" "}
-                <Evidence kind={props.model.contextTokens.evidence} />
-              </>
-            )}
-          </dd>
-        </div>
-        <div>
-          <dt>Entrada</dt>
-          <dd>{props.model.inputModalities.map(modalityInLabel).join(", ")}</dd>
-        </div>
-        <div>
-          <dt>Salida</dt>
-          <dd>{props.model.outputModalities.map(modalityOutLabel).join(", ")}</dd>
-        </div>
-      </dl>
-      <h3>Benchmarks</h3>
-      {props.model.benchmarks.length === 0 ? (
-        <p>Este modelo no tiene benchmarks en el catálogo.</p>
+      <p className="meta">
+        Entrada {props.model.inputModalities.map(modalityInLabel).join(", ")}. Salida{" "}
+        {props.model.outputModalities.map(modalityOutLabel).join(", ")}.
+      </p>
+      <h3>En la tabla</h3>
+      <p className="meta">
+        {sheet === null
+          ? "Sin esfuerzo de referencia"
+          : (sheet.pageLabel ?? "Sin pageLabel")}
+      </p>
+      <EffortFacts effort={referenceEffort} />
+      <h3>Esfuerzos publicados</h3>
+      {record === undefined ? (
+        <p>No hay JSON oficial para este modelo.</p>
+      ) : record.efforts.length === 0 ? (
+        <p>El JSON oficial no trae esfuerzos.</p>
       ) : (
-        <ul className="benchmarks">
-          {props.model.benchmarks.map((benchmark, index) => (
-            <li key={`${benchmark.id}-${benchmark.effort ?? "sin-esfuerzo"}-${index}`}>
-              <strong>
-                {benchmark.name}
-                {benchmark.effort ? ` · ${benchmark.effort}` : ""}
-              </strong>
-              {benchmark.column ? <span className="tag">columna</span> : null}
-              <span className="meta">{focusLabel(benchmark.focus)}</span>
-              <span>
-                {formatMeasurement(benchmark.score)} <Evidence kind={benchmark.score.evidence} />
-              </span>
-              {benchmark.score.interval ? (
-                <span className="meta">
-                  Intervalo {formatNumber(benchmark.score.interval.low)} a{" "}
-                  {formatNumber(benchmark.score.interval.high)}
-                </span>
-              ) : null}
-              <a href={benchmark.score.source} target="_blank" rel="noreferrer">
-                Fuente
-              </a>
-              <span className="meta">{benchmark.score.asOf}</span>
-              {benchmark.score.method ? <span className="meta">{benchmark.score.method}</span> : null}
-            </li>
-          ))}
-        </ul>
+        record.efforts.map((effort, index) => (
+          <section key={`${effort.pageLabel ?? "sin-etiqueta"}-${effort.sourceUrl ?? "sin-fuente"}-${index}`}>
+            <h3>
+              {effort.pageLabel ?? "Sin pageLabel"}
+              {index === referenceIndex ? <span className="tag">referencia</span> : null}
+            </h3>
+            {effort.sourceUrl ? (
+              <p className="meta">
+                <a href={effort.sourceUrl} target="_blank" rel="noreferrer">
+                  {effort.sourceUrl}
+                </a>
+              </p>
+            ) : null}
+            <EffortFacts effort={effort} />
+            {effort.benchmarks.length === 0 ? (
+              <p>Este esfuerzo no publica benchmarks.</p>
+            ) : (
+              <ul className="benchmarks">
+                {effort.benchmarks.map((benchmark, benchIndex) => (
+                  <li key={`${benchmark.name}-${benchmark.variant ?? "sin-variante"}-${benchIndex}`}>
+                    <BenchmarkItem benchmark={benchmark} />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))
       )}
-      <h3>Proveedores</h3>
-      <ul className="providers">
-        {props.model.providers.map((provider) => {
-          const reference = provider.id === props.model.referenceProviderId;
-          const cost =
-            provider.inputUsdPerMillion !== null && provider.outputUsdPerMillion !== null
-              ? headline({ ...props.model, referenceProviderId: provider.id }).cost
-              : null;
-          return (
-            <li key={provider.id}>
-              <strong>{provider.name}</strong>
-              {reference ? <span className="tag">referencia</span> : null}
-              <span>
-                Entrada{" "}
-                {provider.inputUsdPerMillion === null ? (
-                  <Missing />
-                ) : (
-                  <>
-                    {formatMeasurement(provider.inputUsdPerMillion)}{" "}
-                    <Evidence kind={provider.inputUsdPerMillion.evidence} />
-                  </>
-                )}
-              </span>
-              <span>
-                Salida{" "}
-                {provider.outputUsdPerMillion === null ? (
-                  <Missing />
-                ) : (
-                  <>
-                    {formatMeasurement(provider.outputUsdPerMillion)}{" "}
-                    <Evidence kind={provider.outputUsdPerMillion.evidence} />
-                  </>
-                )}
-              </span>
-              <span>
-                Coste de la tarea {cost === null ? <Missing /> : formatMeasurement(cost)}
-              </span>
-              <span>
-                TTFT{" "}
-                {provider.ttftMs === null ? <Missing /> : formatMeasurement(provider.ttftMs)}
-              </span>
-              {provider.note ? <span className="meta">{provider.note}</span> : null}
-            </li>
-          );
-        })}
-      </ul>
     </section>
   );
 }

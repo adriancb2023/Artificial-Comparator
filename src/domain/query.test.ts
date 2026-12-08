@@ -141,10 +141,8 @@ describe("applyQuery", () => {
     expect(floor.map((model) => model.id)).toEqual(["agent-only"]);
   });
 
-  it("drops models with unknown cost or TTFT when a max is set", () => {
-    const byCost = applyQuery([agent, generator], { ...INITIAL_FILTERS, maxCostUsd: 1 }, "cost");
-    expect(byCost.map((model) => model.id)).toEqual(["agent-only"]);
-    const byTtft = applyQuery([agent, generator], { ...INITIAL_FILTERS, maxTtftMs: 1000 }, "ttft");
+  it("drops models with unknown TTFT when a max is set", () => {
+    const byTtft = applyQuery([agent, generator], { ...INITIAL_FILTERS, maxTtftSeconds: 1 }, "ttft");
     expect(byTtft.map((model) => model.id)).toEqual(["agent-only"]);
   });
 

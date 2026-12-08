@@ -1,0 +1,137 @@
+{
+  "catalogId": "openai/gpt-6-sol",
+  "name": "GPT-6 Sol",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-sol",
+      "intelligence": 44.1049959799214,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.54,
+      "outputTokensPerSec": 122.103484627315,
+      "ttftSeconds": 41.0134516441863,
+      "contextTokens": 1050000,
+      "benchmarks": [
+        {
+          "name": "TERMINAL-BENCH 4.1",
+          "score": 50.3,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "Codex",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "Xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-sol",
+      "intelligence": null,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.54,
+      "outputTokensPerSec": 113.302556013785,
+      "ttftSeconds": 17.525797722152,
+      "contextTokens": 1050000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "High",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-sol",
+      "intelligence": null,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.54,
+      "outputTokensPerSec": 109.26021861854,
+      "ttftSeconds": 7.16064933438454,
+      "contextTokens": 1050000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-sol",
+      "intelligence": null,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.54,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": 1050000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-sol",
+      "intelligence": null,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.54,
+      "outputTokensPerSec": 99.4867599782685,
+      "ttftSeconds": 2.09495812898282,
+      "contextTokens": 1050000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Non-reasoning",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-sol",
+      "intelligence": null,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.54,
+      "outputTokensPerSec": 105.655093463273,
+      "ttftSeconds": 1.36063353372996,
+      "contextTokens": 1050000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 83.15,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 44.44,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

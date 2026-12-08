@@ -1,0 +1,114 @@
+{
+  "catalogId": "openai/gpt-6.1-terra",
+  "name": "GPT-6.1 Terra",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+      "intelligence": 51.3907865344692,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5,
+      "publishedBlendUsd": 0.735,
+      "outputTokensPerSec": 62.1802042419806,
+      "ttftSeconds": 197.848384788033,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "TERMINAL-BENCH 4.1",
+          "score": 53.3,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "Codex",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "Xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+      "intelligence": 45.250051789066,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5,
+      "publishedBlendUsd": 0.735,
+      "outputTokensPerSec": 62.1538383853373,
+      "ttftSeconds": 36.7456566828485,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "High",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+      "intelligence": 42.5354609722664,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5,
+      "publishedBlendUsd": 0.735,
+      "outputTokensPerSec": 60.9341152528858,
+      "ttftSeconds": 12.2228582736338,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+      "intelligence": 38.1147026172924,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5,
+      "publishedBlendUsd": 0.735,
+      "outputTokensPerSec": 61.8774011486225,
+      "ttftSeconds": 4.97290513915313,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+      "intelligence": 29.4169280792131,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5,
+      "publishedBlendUsd": 0.735,
+      "outputTokensPerSec": 59.6499001187884,
+      "ttftSeconds": 2.87899780239231,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Non-reasoning",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+      "intelligence": 30.465393816852,
+      "inputUsdPerMillion": 1,
+      "outputUsdPerMillion": 5,
+      "publishedBlendUsd": 0.735,
+      "outputTokensPerSec": 60.6542256427027,
+      "ttftSeconds": 2.24650726423013,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 49.49,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

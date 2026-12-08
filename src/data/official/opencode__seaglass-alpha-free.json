@@ -1,0 +1,22 @@
+{
+  "catalogId": "opencode/seaglass-alpha-free",
+  "name": "Seaglass Alpha Free",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://opencode.ai/zen/v1/models",
+      "intelligence": null,
+      "inputUsdPerMillion": 0,
+      "outputUsdPerMillion": 0,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": 1048576,
+      "benchmarks": []
+    }
+  ],
+  "pagesNotFound": [
+    "https://artificialanalysis.ai/es/models/seaglass"
+  ]
+}

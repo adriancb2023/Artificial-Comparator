@@ -1,0 +1,113 @@
+{
+  "catalogId": "openai/gpt-6.1-sol",
+  "name": "GPT-6.1 Sol",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+      "intelligence": 54.6592388643199,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.47,
+      "outputTokensPerSec": 51.0645058835428,
+      "ttftSeconds": 171.35403027071,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "TERMINAL-BENCH 4.1",
+          "score": 60.9,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "Codex",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "Xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+      "intelligence": 52.407714202786,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.47,
+      "outputTokensPerSec": 47.8052724870174,
+      "ttftSeconds": 77.1075898484703,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "SWE-Bench Pro V2",
+          "score": 96.11,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": "mini-swe-agent",
+          "variant": "full",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
+          "asOf": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "pageLabel": "High",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+      "intelligence": 50.2786181431485,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.47,
+      "outputTokensPerSec": 47.6052493355017,
+      "ttftSeconds": 42.7052938072488,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+      "intelligence": 46.3468797067114,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.47,
+      "outputTokensPerSec": 49.2856538441814,
+      "ttftSeconds": 6.02222577983337,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+      "intelligence": 34.8029244314559,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 10,
+      "publishedBlendUsd": 1.47,
+      "outputTokensPerSec": 49.8468399915585,
+      "ttftSeconds": 2.67580398672802,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 55.05,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

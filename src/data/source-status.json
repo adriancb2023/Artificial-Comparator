@@ -108,6 +108,12 @@
       "url": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
       "status": "200",
       "detail": "DeepSWE 1.1 oficial, 22 sep 2026. 39 filas de esfuerzo en 11 modelos, mini-swe-agent y pass@1. La celda usa el esfuerzo más alto que completó las 113 tareas. Mercor, Artificial Analysis y Fireworks están en effort-runs.json y no entran en la celda."
+    },
+    {
+      "id": "scale-swe-bench-pro-v2",
+      "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+      "status": "200",
+      "detail": "Variante Full, 642 tareas, leída el 8 dic 2026. Diez celdas nuevas: Gemini 4 Argon 99,22, Fable 5.1 99,1, Kimi K3 97,7, GPT-6 Astra 96,9, GPT-6.1 Sol 96,11, Sonnet 5.5 95,79, GPT-5.6 Sol 95,5, Gemini 3.8 Flash 94,86, Sonnet 5 93,15, Haiku 5.5 87,23. La variante Hard no entra. El 39,45 de Haiku 4.5 es el tablero v1 y sale de la columna."
     }
   ]
 }

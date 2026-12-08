@@ -1,0 +1,437 @@
+{
+  "catalogId": "anthropic/claude-sonnet-4.6",
+  "name": "Claude Sonnet 4.6",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Claude Sonnet 4.6 (Max)",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+      "intelligence": null,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15,
+      "publishedBlendUsd": 2.31,
+      "outputTokensPerSec": 58,
+      "ttftSeconds": 69.32,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AA-AnalystAgent",
+          "score": 20,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1062,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 80,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Conviction Score",
+          "score": 29,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Expressiveness Score",
+          "score": 8,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Imagination Score",
+          "score": 59,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Informativeness Score",
+          "score": 14,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Organization Score",
+          "score": 8,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Slop Score",
+          "score": 52,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Transparency Score",
+          "score": 75,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Warmth Score",
+          "score": 17,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "APEX-Agents-AA",
+          "score": 28,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 20.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 3.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 15.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1243,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 87.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 33.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "IFBench",
+          "score": 56.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "ITBench-AA",
+          "score": 39.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 7.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 73,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 50.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 71.2,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 2.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench Hard",
+          "score": 53,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "𝜏²-Bench Telecom",
+          "score": 75.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        },
+        {
+          "name": "𝜏³-Banking",
+          "score": 34.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 4.6 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "Claude Sonnet 4.6 (Non-reasoning, Low)",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+      "intelligence": null,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15,
+      "publishedBlendUsd": 2.31,
+      "outputTokensPerSec": 55,
+      "ttftSeconds": null,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Claude Sonnet 4.6 (Non-reasoning, High)",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-4-6",
+      "intelligence": null,
+      "inputUsdPerMillion": 3,
+      "outputUsdPerMillion": 15,
+      "publishedBlendUsd": 2.31,
+      "outputTokensPerSec": 56,
+      "ttftSeconds": null,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "SWE-bench Verified",
+          "score": 77.4,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "LiveCodeBench",
+          "score": 82.09,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+          "asOf": "2026-09-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 57.3,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": "high",
+      "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "DeepSWE pass@1",
+          "score": 0.29933481152993346,
+          "unit": "ratio",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.5663716814159292,
+          "unit": "ratio",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

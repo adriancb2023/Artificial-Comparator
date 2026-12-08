@@ -1,0 +1,850 @@
+{
+  "catalogId": "google/gemini-3.8-flash",
+  "name": "Gemini 3.8 Flash",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "high",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+      "intelligence": 30.695296844214,
+      "inputUsdPerMillion": 0.75,
+      "outputUsdPerMillion": 3.75,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 114.471084061718,
+      "ttftSeconds": 16.1138918009845,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 59.93009432118242,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 46.5,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 18.2857142857143,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 18.7427777777778,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 36.3585,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 21,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 0,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 48.378515868589595,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 51.69364567799689,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 33.1,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 47.8220574606117,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "MKA",
+          "score": 35.2683583272006,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 10.5555555555556,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 87.6404494382023,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 19.6969696969697,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 18.181818181818198,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 10,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 50.53333333333333,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 56.5972222222222,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "VIALS-AA",
+          "score": 40.993788819875775,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 85.606936416185,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-AnalystAgent",
+          "score": 46.25,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 81.3333333333333,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 95.2525252525253,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "ITBench-AA",
+          "score": 52.5423728813559,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "𝜏³-Banking",
+          "score": 44.948453608247405,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-3D",
+          "score": 974.1137,
+          "unit": "elo",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1205.05,
+          "unit": "elo",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 44.88,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "SWE-Bench Pro V2",
+          "score": 94.86,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": "Full",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-10-07"
+        },
+        {
+          "name": "SWE-Bench Pro V2",
+          "score": 58.8,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": "HARD",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "DeepSWE",
+          "score": 0.738255033557047,
+          "unit": "pass@1",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 18.2,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 19.1,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/?version=4.0",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+      "intelligence": 30.078569475636,
+      "inputUsdPerMillion": 0.75,
+      "outputUsdPerMillion": 3.75,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 102.000187392063,
+      "ttftSeconds": 9.61498086656432,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 60.8899739211415,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 45,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 12.285714285714299,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 16.4714393939394,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 37.126,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 22.8,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 29.099999999999998,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 42.122335495829496,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 12.7777777777778,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 83.8951310861423,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 19.6969696969697,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 19.6969696969697,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 10.4761904761905,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 49.63333333333333,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 55.0925925925926,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 84.2196531791908,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 84,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 93.53535353535351,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "𝜏³-Banking",
+          "score": 45.7731958762887,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1183.46,
+          "unit": "elo",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE",
+          "score": 0.7101769911504425,
+          "unit": "pass@1",
+          "pageLabel": "medium",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "pageLabel": "low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+      "intelligence": 22.497797187349,
+      "inputUsdPerMillion": 0.75,
+      "outputUsdPerMillion": 3.75,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 99.5246966608203,
+      "ttftSeconds": 5.38010328720479,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 36.509404614862525,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 33.5,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 4,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 8.06391414141414,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 27.4745,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 18.6,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 24.3,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 37.0713623725672,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 15.5555555555556,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 83.1460674157303,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 10.1010101010101,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 9.595959595959599,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 8.0952380952381,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 48.266666666666666,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 54.976851851851805,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 84.5086705202312,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 80.6666666666667,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 92.020202020202,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "𝜏³-Banking",
+          "score": 33.1958762886598,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1063.82,
+          "unit": "elo",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-3-8-flash",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "SWE-bench Verified",
+          "score": 80,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01"
+        },
+        {
+          "name": "LiveCodeBench",
+          "score": 89.48,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+          "asOf": "2026-09-01"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 81.27,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 19.7,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

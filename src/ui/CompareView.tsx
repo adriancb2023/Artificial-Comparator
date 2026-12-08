@@ -1,32 +1,18 @@
-import { CODING_CATEGORIES, independentBenchmark } from "../domain/coding-categories";
-import { headline } from "../domain/metrics";
+import { CODING_CATEGORIES } from "../domain/coding-categories";
+import { codingPublished, referenceSheet } from "../domain/official";
 import type { Model } from "../domain/schema";
-import { Evidence, Missing } from "./Evidence";
 import {
-  formatMeasurement,
-  formatNumber,
   licenseLabel,
   surfaceLabel,
   modalityInLabel,
   modalityOutLabel,
 } from "./format";
+import { PublishedFigure } from "./Published";
 
 export function CompareView(props: {
   models: readonly Model[];
-  task: { inputTokens: number; outputTokens: number };
   onBack: () => void;
 }) {
-  const names = new Set<string>();
-  const benchmarkNames: string[] = [];
-  for (const model of props.models) {
-    for (const benchmark of model.benchmarks) {
-      if (!names.has(benchmark.name)) {
-        names.add(benchmark.name);
-        benchmarkNames.push(benchmark.name);
-      }
-    }
-  }
-
   return (
     <section className="compare">
       <div className="panel-head">
@@ -52,19 +38,19 @@ export function CompareView(props: {
               <th scope="colgroup" colSpan={props.models.length + 1}>Rendimiento en código</th>
             </tr>
             {CODING_CATEGORIES.map((category) => (
-              <tr key={category.benchmarkId}>
+              <tr key={category.sort}>
                 <th scope="row" title={category.title}>{category.label}</th>
                 {props.models.map((model) => {
-                  const benchmark = independentBenchmark(model, category.benchmarkId);
+                  const published = codingPublished(model.id, category.sort);
                   return (
                     <td key={model.id} className="num">
-                      {benchmark === undefined ? <Missing /> : (
-                        <>
-                          <span className="coding-value">{formatNumber(benchmark.score.value)}</span>
-                          {benchmark.effort ? <span className="meta">{benchmark.effort}</span> : null}
-                          <Evidence kind={benchmark.score.evidence} />
-                        </>
-                      )}
+                      <PublishedFigure
+                        value={published?.score ?? null}
+                        kind="score"
+                        scoreUnit={published?.unit ?? null}
+                        effort={published?.pageLabel ?? null}
+                        prominent
+                      />
                     </td>
                   );
                 })}
@@ -72,52 +58,84 @@ export function CompareView(props: {
             ))}
             <tr>
               <th scope="row">Inteligencia</th>
-              {props.models.map((model) => (
-                <td key={model.id}>
-                  {model.intelligence === null ? <Missing /> : formatMeasurement(model.intelligence)}
-                </td>
-              ))}
+              {props.models.map((model) => {
+                const sheet = referenceSheet(model.id);
+                return (
+                  <td key={model.id}>
+                    <PublishedFigure
+                      value={sheet?.intelligence ?? null}
+                      kind="index"
+                      effort={sheet?.pageLabel ?? null}
+                    />
+                  </td>
+                );
+              })}
             </tr>
             <tr className="group">
-              <th scope="colgroup" colSpan={props.models.length + 1}>Coste y tiempo</th>
+              <th scope="colgroup" colSpan={props.models.length + 1}>Latencia y contexto</th>
             </tr>
             <tr>
-              <th scope="row">Coste/tarea</th>
+              <th scope="row">TTFT</th>
               {props.models.map((model) => {
-                const cost = headline(model, props.task).cost;
-                const values = props.models.map((item) => headline(item, props.task).cost?.value ?? null);
-                const known = values.filter((value): value is number => value !== null);
-                const best = known.length > 1 && cost !== null && cost.value === Math.min(...known);
+                const sheet = referenceSheet(model.id);
                 return (
-                  <td key={model.id} className={best ? "best" : undefined}>
-                    {cost === null ? <Missing /> : formatMeasurement(cost)}
+                  <td key={model.id}>
+                    <PublishedFigure
+                      value={sheet?.ttftSeconds ?? null}
+                      kind="seconds"
+                      effort={sheet?.pageLabel ?? null}
+                    />
                   </td>
                 );
               })}
             </tr>
             <tr>
-              <th scope="row">Tiempo/tarea</th>
+              <th scope="row">Contexto</th>
               {props.models.map((model) => {
-                const duration = headline(model, props.task).duration;
+                const sheet = referenceSheet(model.id);
                 return (
-                  <td key={model.id}>{duration === null ? <Missing /> : formatMeasurement(duration)}</td>
+                  <td key={model.id}>
+                    <PublishedFigure
+                      value={sheet?.contextTokens ?? null}
+                      kind="tokens"
+                      effort={sheet?.pageLabel ?? null}
+                    />
+                  </td>
+                );
+              })}
+            </tr>
+            <tr className="group">
+              <th scope="colgroup" colSpan={props.models.length + 1}>Tarifas publicadas</th>
+            </tr>
+            <tr>
+              <th scope="row">Entrada</th>
+              {props.models.map((model) => {
+                const sheet = referenceSheet(model.id);
+                return (
+                  <td key={model.id}>
+                    <PublishedFigure
+                      value={sheet?.inputUsdPerMillion ?? null}
+                      kind="usd-per-million"
+                      effort={sheet?.pageLabel ?? null}
+                    />
+                  </td>
                 );
               })}
             </tr>
             <tr>
-              <th scope="row">TTFT</th>
+              <th scope="row">Salida</th>
               {props.models.map((model) => {
-                const ttft = headline(model, props.task).provider.ttftMs;
-                return <td key={model.id}>{ttft === null ? <Missing /> : formatMeasurement(ttft)}</td>;
+                const sheet = referenceSheet(model.id);
+                return (
+                  <td key={model.id}>
+                    <PublishedFigure
+                      value={sheet?.outputUsdPerMillion ?? null}
+                      kind="usd-per-million"
+                      effort={sheet?.pageLabel ?? null}
+                    />
+                  </td>
+                );
               })}
-            </tr>
-            <tr>
-              <th scope="row">Contexto</th>
-              {props.models.map((model) => (
-                <td key={model.id}>
-                  {model.contextTokens === null ? <Missing /> : formatMeasurement(model.contextTokens)}
-                </td>
-              ))}
             </tr>
             <tr className="group">
               <th scope="colgroup" colSpan={props.models.length + 1}>Disponibilidad y ficha</th>
@@ -139,50 +157,15 @@ export function CompareView(props: {
               {props.models.map((model) => <td key={model.id}>{model.creator}</td>)}
             </tr>
             <tr>
-              <th scope="row">Entrada</th>
+              <th scope="row">Modalidad de entrada</th>
               {props.models.map((model) => (
                 <td key={model.id}>{model.inputModalities.map(modalityInLabel).join(", ")}</td>
               ))}
             </tr>
             <tr>
-              <th scope="row">Salida</th>
+              <th scope="row">Modalidad de salida</th>
               {props.models.map((model) => (
                 <td key={model.id}>{model.outputModalities.map(modalityOutLabel).join(", ")}</td>
-              ))}
-            </tr>
-            {benchmarkNames.map((name) => (
-              <tr key={name}>
-                <th scope="row">{name}</th>
-                {props.models.map((model) => {
-                  const benchmark = model.benchmarks.find((item) => item.name === name);
-                  return (
-                    <td key={model.id}>
-                      {benchmark === undefined ? (
-                        <Missing />
-                      ) : (
-                        <>
-                          {formatMeasurement(benchmark.score)}{" "}
-                          <Evidence kind={benchmark.score.evidence} />
-                        </>
-                      )}
-                    </td>
-                  );
-                })}
-              </tr>
-            ))}
-            <tr>
-              <th scope="row">Proveedores</th>
-              {props.models.map((model) => (
-                <td key={model.id}>
-                  <ul className="plain">
-                    {model.providers.map((provider) => (
-                      <li key={provider.id}>
-                        {provider.name}
-                        {provider.id === model.referenceProviderId ? " (referencia)" : ""}
-                      </li>
-                    ))}
-                  </ul>
-                </td>
               ))}
             </tr>
           </tbody>

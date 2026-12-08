@@ -1,0 +1,199 @@
+{
+  "catalogId": "openai/gpt-6-astra",
+  "name": "GPT-6 Astra",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+      "intelligence": 56.8538559596797,
+      "inputUsdPerMillion": 10,
+      "outputUsdPerMillion": 50,
+      "publishedBlendUsd": 7.7,
+      "outputTokensPerSec": 46.7484904627296,
+      "ttftSeconds": 176.803024095983,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "TERMINAL-BENCH 4.1",
+          "score": 60.3,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "Codex",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        },
+        {
+          "name": "pass@1",
+          "score": 0.7323008849557522,
+          "unit": "rate",
+          "pageLabel": "max",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "pageLabel": "Xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+      "intelligence": 55.3562519074731,
+      "inputUsdPerMillion": 10,
+      "outputUsdPerMillion": 50,
+      "publishedBlendUsd": 7.7,
+      "outputTokensPerSec": 48.822483086814,
+      "ttftSeconds": 93.0314085378512,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "pass@1",
+          "score": 0.7411504424778761,
+          "unit": "rate",
+          "pageLabel": "xhigh",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "pageLabel": "High",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+      "intelligence": 54.900343373011,
+      "inputUsdPerMillion": 10,
+      "outputUsdPerMillion": 50,
+      "publishedBlendUsd": 7.7,
+      "outputTokensPerSec": 47.5410987485442,
+      "ttftSeconds": 39.2019949860845,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "SWE-Bench Pro V2",
+          "score": 96.90,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "Codex",
+          "variant": "full",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "SWE-Bench Pro V2",
+          "score": 90.20,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "Codex",
+          "variant": "hard",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "pass@1",
+          "score": 0.7323008849557522,
+          "unit": "rate",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "pageLabel": "Medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+      "intelligence": 51.7063545379264,
+      "inputUsdPerMillion": 10,
+      "outputUsdPerMillion": 50,
+      "publishedBlendUsd": 7.7,
+      "outputTokensPerSec": 48.3213750718401,
+      "ttftSeconds": 5.7496351098524,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "pass@1",
+          "score": 0.7278761061946902,
+          "unit": "rate",
+          "pageLabel": "medium",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "pageLabel": "Low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+      "intelligence": 43.4864974743676,
+      "inputUsdPerMillion": 10,
+      "outputUsdPerMillion": 50,
+      "publishedBlendUsd": 7.7,
+      "outputTokensPerSec": 51.1578183911247,
+      "ttftSeconds": 3.18610916753812,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "pass@1",
+          "score": 0.6703539823008849,
+          "unit": "rate",
+          "pageLabel": "low",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 87.27,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 59.60,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

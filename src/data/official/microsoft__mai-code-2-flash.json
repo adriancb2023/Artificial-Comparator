@@ -1,0 +1,66 @@
+{
+  "catalogId": "microsoft/mai-code-2-flash",
+  "name": "MAI Code 2 Flash",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "max",
+      "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf?v=2",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": 1050000,
+      "benchmarks": [
+        {
+          "name": "DeepSWE 1.1",
+          "score": 59.9,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "GitHub Copilot CLI",
+          "variant": null,
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf?v=2",
+          "asOf": "2026-11-17"
+        },
+        {
+          "name": "TerminalBench 2.1",
+          "score": 78.3,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "GitHub Copilot CLI",
+          "variant": null,
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf?v=2",
+          "asOf": "2026-11-17"
+        },
+        {
+          "name": "SWE Atlas",
+          "score": 44.8,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "GitHub Copilot CLI",
+          "variant": null,
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf?v=2",
+          "asOf": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+      "intelligence": null,
+      "inputUsdPerMillion": 0.05,
+      "outputUsdPerMillion": 0.25,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": []
+    }
+  ],
+  "pagesNotFound": [
+    "https://artificialanalysis.ai/es/models/mai-code-2-flash",
+    "https://artificialanalysis.ai/es/models/microsoft-mai-code-2-flash"
+  ]
+}

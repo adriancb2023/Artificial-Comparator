@@ -1,18 +1,9 @@
 import { useMemo, useState } from "react";
 import { catalog } from "../domain/catalog";
-import {
-  expensiveBaseline,
-  flowCost,
-  optimizeAssignment,
-  percentCheaper,
-  pricePerTask,
-  pricedModels,
-  type Assignment,
-} from "../domain/flow";
+import { optimizeAssignment, pricedModels, type Assignment } from "../domain/flow";
 import { PLATFORMS } from "../domain/platforms";
 import type { Surface } from "../domain/schema";
 import { SUBAGENTS, subagentTokens, type SubagentId, type TaskProfile } from "../domain/tasks";
-import { Missing } from "./Evidence";
 import { formatNumber, surfaceLabel } from "./format";
 
 export function FlowView(props: {
@@ -27,22 +18,6 @@ export function FlowView(props: {
     [platforms],
   );
   const candidates = pricedModels(pool, platforms);
-  const total = flowCost(catalog, props.assignment, props.task);
-  const baselineModel = expensiveBaseline(candidates);
-  const baseline =
-    baselineModel === null
-      ? null
-      : flowCost(
-          catalog,
-          {
-            planner: baselineModel.id,
-            research: baselineModel.id,
-            code: baselineModel.id,
-            debug: baselineModel.id,
-          },
-          props.task,
-        );
-  const saving = total !== null && baseline !== null ? percentCheaper(baseline, total) : null;
 
   function togglePlatform(surface: Surface) {
     setPlatforms((current) =>
@@ -82,8 +57,6 @@ export function FlowView(props: {
       <div className="role-grid">
         {SUBAGENTS.map((role) => {
           const tokens = subagentTokens(props.task, role);
-          const model = catalog.find((item) => item.id === props.assignment[role.id]);
-          const cost = model ? pricePerTask(model, tokens.inputTokens, tokens.outputTokens) : null;
           return (
             <article key={role.id}>
               <h2>{role.label}</h2>
@@ -104,22 +77,9 @@ export function FlowView(props: {
               <p className="meta">
                 {formatNumber(tokens.inputTokens)} de entrada y {formatNumber(tokens.outputTokens)} de salida.
               </p>
-              <p>Coste {cost === null ? <Missing /> : `${formatNumber(cost)} USD`}</p>
             </article>
           );
         })}
-      </div>
-      <div className="panel">
-        <h2>Tarea completa</h2>
-        <p>Coste estimado {total === null ? <Missing /> : `${formatNumber(total)} USD`}</p>
-        <p>
-          Tiempo total <Missing title="No hay TTFT ni tokens por segundo publicados, así que el tiempo no se calcula." />
-        </p>
-        <p>
-          {saving === null || baselineModel === null
-            ? "El ahorro frente al modelo más caro no se puede calcular."
-            : `Ahorro del ${formatNumber(Math.max(saving, 0))} % frente a usar ${baselineModel.name} en los cuatro subagentes.`}
-        </p>
       </div>
     </section>
   );

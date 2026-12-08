@@ -1,0 +1,102 @@
+{
+  "catalogId": "openai/gpt-6.2-astra",
+  "name": "GPT-6.2 Astra",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "Max",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+      "intelligence": 62.189304109902,
+      "inputUsdPerMillion": 8,
+      "outputUsdPerMillion": 40,
+      "publishedBlendUsd": 5.88,
+      "outputTokensPerSec": 38.3466739435091,
+      "ttftSeconds": 222.207484269615,
+      "contextTokens": 1000000,
+      "benchmarks": [
+        {
+          "name": "TERMINAL-BENCH 4.1",
+          "score": 62.1,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "Codex",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "Xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+      "intelligence": 61.762252739159,
+      "inputUsdPerMillion": 8,
+      "outputUsdPerMillion": 40,
+      "publishedBlendUsd": 5.88,
+      "outputTokensPerSec": 37.2815286534811,
+      "ttftSeconds": 70.4153299772579,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "High",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+      "intelligence": 60.2902482358449,
+      "inputUsdPerMillion": 8,
+      "outputUsdPerMillion": 40,
+      "publishedBlendUsd": 5.88,
+      "outputTokensPerSec": 37.5950402655036,
+      "ttftSeconds": 30.4215847990002,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Medium",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+      "intelligence": 57.0491302643707,
+      "inputUsdPerMillion": 8,
+      "outputUsdPerMillion": 40,
+      "publishedBlendUsd": 5.88,
+      "outputTokensPerSec": 38.6088961765204,
+      "ttftSeconds": 5.1546733725867,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": "Low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+      "intelligence": 45.6504174923967,
+      "inputUsdPerMillion": 8,
+      "outputUsdPerMillion": 40,
+      "publishedBlendUsd": 5.88,
+      "outputTokensPerSec": 36.343790830605,
+      "ttftSeconds": 3.65634168503957,
+      "contextTokens": 1000000,
+      "benchmarks": []
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 63.13,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}

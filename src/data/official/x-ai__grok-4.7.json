@@ -1,0 +1,700 @@
+{
+  "catalogId": "x-ai/grok-4.7",
+  "name": "Grok 4.7",
+  "collectedAt": "2026-12-08",
+  "efforts": [
+    {
+      "pageLabel": "xhigh",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+      "intelligence": 35.3663261006589,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 6,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 86.8584972036687,
+      "ttftSeconds": 52.558321921895,
+      "contextTokens": 500000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 65.55835148969457,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 33.5,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 17.714285714285698,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 28.8764141414141,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 33.834199999999996,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "FrontierPhysics",
+          "score": 5.736781303701237,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 20,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 9.444444444444446,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 56.01757995204535,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 55.77613438810265,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 23.2,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 43.1417979610751,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "MKA",
+          "score": 40.14341572982242,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 20,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 25.7575757575758,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 24.2424242424242,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 11.4285714285714,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 42.699999999999996,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 57.4074074074074,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "VIALS-AA",
+          "score": 37.88819875776397,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-AnalystAgent",
+          "score": 52.5,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 76.6666666666667,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "ITBench-AA",
+          "score": 42.0809792843691,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-3D",
+          "score": 992.4478,
+          "unit": "elo",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1632.97,
+          "unit": "elo",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 79.99,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 38.8,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": "Grok Build",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 37.6,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": "Grok Build",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/?version=4.0",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "high",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+      "intelligence": 35.1761675080915,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 6,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 88.2565336615088,
+      "ttftSeconds": 33.4802627564484,
+      "contextTokens": 500000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 63.51937297314658,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 37,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 18,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 27.5427777777778,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 34.1543,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 23.2,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 23.599999999999998,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 42.3076923076923,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 18.8888888888889,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 24.747474747474698,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 24.747474747474698,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 9.52380952380952,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 41.766666666666666,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 57.7546296296296,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-AnalystAgent",
+          "score": 55,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 77,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1627.65,
+          "unit": "elo",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": "low",
+      "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+      "intelligence": 31.132077602567,
+      "inputUsdPerMillion": 2,
+      "outputUsdPerMillion": 6,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": 84.0674277925784,
+      "ttftSeconds": 8.87232808769588,
+      "contextTokens": 500000,
+      "benchmarks": [
+        {
+          "name": "AutomationBench-AA",
+          "score": 56.738374074662836,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 43.5,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 13.4285714285714,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 21.8224494949495,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 39.593366666666704,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 21.4,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 18.5,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 39.156626506024104,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 21.1111111111111,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 16.161616161616198,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 16.161616161616198,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 4.76190476190476,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 45.733333333333334,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 54.86111111111111,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 78.150289017341,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 80,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1490.45,
+          "unit": "elo",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 73.41,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 28.79,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "pagesNotFound": []
+}
