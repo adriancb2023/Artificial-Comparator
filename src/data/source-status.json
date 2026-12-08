@@ -1,0 +1,113 @@
+{
+  "syncedAt": "2026-12-08",
+  "sources": [
+    {
+      "id": "artificial-analysis-legacy",
+      "url": "https://artificialanalysis.ai/api/v2/data/llms/models",
+      "status": "410",
+      "detail": "Retirada el 4 nov 2026. La ruta nueva pide clave y documenta coding_index como null."
+    },
+    {
+      "id": "artificial-analysis",
+      "url": "https://artificialanalysis.ai/api/v2/language/models/free",
+      "status": "401",
+      "detail": "Sin AA_API_KEY. Una llamada sin clave ya respondió 401. No hay TTFT ni velocidad que copiar."
+    },
+    {
+      "id": "openrouter",
+      "url": "https://openrouter.ai/api/v1/models",
+      "status": "200",
+      "detail": "Inteligencia nueva en 0 modelos. coding_index null en 476 fichas. latency_last_30m viene null en los proveedores consultados."
+    },
+    {
+      "id": "models-dev",
+      "url": "https://models.dev/api.json",
+      "status": "200",
+      "detail": "10014 modelos con coste, contexto y tool calling. Esa API no trae TTFT ni benchmarks de código."
+    },
+    {
+      "id": "swe-bench",
+      "url": "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/master/data/leaderboards.json",
+      "status": "200",
+      "detail": "Coincidencia exacta: Claude Haiku 4.5 66.6%. El resto de nombres del catálogo no está en el tablero."
+    },
+    {
+      "id": "aider",
+      "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/polyglot_leaderboard.yml",
+      "status": "200",
+      "detail": "68 filas. Coincidencias con este catálogo: 0."
+    },
+    {
+      "id": "ultrabench",
+      "url": "https://ultrabench.ai/v1/snapshot",
+      "status": "200",
+      "detail": "0 puntuaciones de código. Leaderboard, ficha del laboratorio o agregador con fuente. No entra una fila marcada como no admisible."
+    },
+    {
+      "id": "llmbench",
+      "url": "https://llmbench.site/downloads/llmbench-summary-parts.csv",
+      "status": "200",
+      "detail": "0 puntuaciones añadidas donde ULTRABENCH no tenía esa prueba. Si la base es estimated, la celda dice estimado."
+    },
+    {
+      "id": "terminal-bench-4-1",
+      "url": "https://www.tbench.ai/leaderboard",
+      "status": "200",
+      "detail": "27 modelos con accuracy oficial. No trae TTFT. La duración del trial es de la prueba larga, no de la tarea de 15.000 tokens."
+    },
+    {
+      "id": "huggingface",
+      "url": "https://huggingface.co/api/datasets",
+      "status": "omitida",
+      "detail": "Lista datasets, no las puntuaciones de LiveCodeBench ni SWE-bench. El tablero usable es el JSON de SWE-bench."
+    },
+    {
+      "id": "phaseo-artificial-analysis",
+      "url": "https://phaseo.app/benchmarks/aa-ttft",
+      "status": "200",
+      "detail": "Espejo público del tablero de Artificial Analysis, porque la API directa sigue en 401. TTFT publicado en 31 modelos y velocidad en 31. Esfuerzo preferido: medium, luego high, low y max. Contexto nuevo en 4. La ficha de MAI Code 2 aporta DeepSWE y Terminal-Bench 2.1. Un alias Free se marca estimado porque la medida es la API del creador."
+    },
+    {
+      "id": "openrouter-live-perf",
+      "url": "https://openrouter.ai/api/frontend/v1/models/find?active=true&fmt=cards&order=top-weekly",
+      "status": "200",
+      "detail": "p50 de latencia y velocidad en 28 modelos, medido sobre el tráfico real de la ruta por defecto. 0 copias estimadas de otro endpoint se han vaciado. 0 pruebas marcadas estimated por el agregador se han quitado. Inteligencia nueva desde la misma API: 0. Quedan 38 modelos con alguna prueba publicada."
+    },
+    {
+      "id": "onyx-coding",
+      "url": "https://onyx.app/best-llm-for-coding",
+      "status": "200",
+      "detail": "33 pruebas de código añadidas solo en modelos que ya estaban y solo donde esa prueba faltaba. Inteligencia nueva: 0. Actualizado en Onyx el 2026-10-13. DeepSWE queda informado porque la página lo marca como cifra del laboratorio."
+    },
+    {
+      "id": "vals-coding",
+      "url": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "status": "200",
+      "detail": "46 pruebas nuevas leídas en los tableros de VALS (LiveCodeBench 1 sep 2026, Terminal-Bench 2.1 1 oct 2026, Terminal-Bench 4.0 7 dic 2026). No se ha copiado el almanaque: sus cifras de Terminal-Bench 4.0 no coinciden con VALS. Una prueba que ya estaba no se sustituye."
+    },
+    {
+      "id": "opencode-status",
+      "url": "https://opencode.ai/status/api/status",
+      "status": "200",
+      "detail": "TTFT y velocidad del propio host Free en 4 modelos (Hy4, MiMo, Seaglass, SubQ). Un gemelo del creador en OpenRouter no se copia. Tinsel, Tidepool, Iceman, Flint, Nemotron Lightning, MAI y Composer no salen en ese estado."
+    },
+    {
+      "id": "copilot-mai-prices",
+      "url": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
+      "status": "200",
+      "detail": "Tarifa de Copilot en 3 modelos MAI. El contexto de MAI-Code-1.1-Flash no está publicado. El precio 0 de SubQ Free no se sustituye por la tarifa de pago de subq.ai."
+    },
+    {
+      "id": "vals-swebench",
+      "url": "https://www.vals.ai/benchmarks/swebench",
+      "status": "200",
+      "detail": "SWE-bench Verified de VALS, 1 sep 2026. Cuatro celdas que no se veían pasan a VALS: Opus 4.8 88,60 (Mini-SWE-agent; Claude Code 85,80 queda en la nota), Sonnet 4.6 77,40, Gemini 3.8 Flash 80,00, Composer 2.5 79,60 (Cursor CLI). Nemotron 3.5 Lightning Free suma 52,80. Una fila que ya apuntaba a VALS o al JSON oficial no se sustituye."
+    },
+    {
+      "id": "deepswe-datacurve",
+      "url": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+      "status": "200",
+      "detail": "DeepSWE 1.1 oficial, 22 sep 2026. 39 filas de esfuerzo en 11 modelos, mini-swe-agent y pass@1. La celda usa el esfuerzo más alto que completó las 113 tareas. Mercor, Artificial Analysis y Fireworks están en effort-runs.json y no entran en la celda."
+    }
+  ]
+}
