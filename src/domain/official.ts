@@ -39,16 +39,6 @@ export type OfficialModel = {
   efforts: OfficialEffort[];
 };
 
-export type OfficialSheet = {
-  pageLabel: string | null;
-  sourceUrl: string | null;
-  intelligence: number | null;
-  ttftSeconds: number | null;
-  contextTokens: number | null;
-  inputUsdPerMillion: number | null;
-  outputUsdPerMillion: number | null;
-};
-
 export type PublishedCoding = {
   name: string;
   score: number;
@@ -235,10 +225,23 @@ function isSweProName(name: string): boolean {
   return /^swe-bench pro\b/.test(normName(name));
 }
 
-function hasFullSwePro(efforts: readonly OfficialEffort[]): boolean {
-  return efforts.some((effort) =>
-    effort.benchmarks.some((bench) => isSweProName(bench.name) && variantKind(bench.variant) === "full"),
-  );
+function namedLabel(value: string | null): string | null {
+  if (value === null || value.trim() === "") {
+    return null;
+  }
+  return value;
+}
+
+const EFFORT_ROW_SEPARATOR = "\u001f";
+
+export function effortRowId(catalogId: string, pageLabel: string): string {
+  return `${catalogId}${EFFORT_ROW_SEPARATOR}${pageLabel}`;
+}
+
+export type NamedEffort = Omit<OfficialEffort, "pageLabel"> & { pageLabel: string };
+
+function publishedBenchmarks(benchmarks: readonly OfficialBenchmark[]): OfficialBenchmark[] {
+  return benchmarks.filter((benchmark) => namedLabel(benchmark.pageLabel) !== null);
 }
 
 function matchesColumn(bench: OfficialBenchmark, column: CodingColumn, fullExists: boolean): boolean {
@@ -270,58 +273,62 @@ function matchesColumn(bench: OfficialBenchmark, column: CodingColumn, fullExist
   }
 }
 
-function hasSheetDatum(effort: OfficialEffort): boolean {
-  return (
-    effort.intelligence !== null ||
-    effort.ttftSeconds !== null ||
-    effort.contextTokens !== null ||
-    effort.inputUsdPerMillion !== null ||
-    effort.outputUsdPerMillion !== null
-  );
+function fillBlank(current: number | null, incoming: number | null): number | null {
+  return current === null ? incoming : current;
 }
 
-function pickEffort(
-  efforts: readonly OfficialEffort[],
-  ok: (effort: OfficialEffort) => boolean,
-): { effort: OfficialEffort; index: number } | null {
-  let bestIndex = -1;
-  let bestRank = Number.NEGATIVE_INFINITY;
-  efforts.forEach((effort, index) => {
-    if (!ok(effort)) {
-      return;
+export function namedEfforts(efforts: readonly OfficialEffort[]): NamedEffort[] {
+  const order: string[] = [];
+  const groups = new Map<string, NamedEffort>();
+  for (const effort of efforts) {
+    const label = namedLabel(effort.pageLabel);
+    if (label === null) {
+      continue;
     }
-    const rank = effortRank(effort.pageLabel);
-    if (bestIndex === -1 || rank > bestRank) {
-      bestIndex = index;
-      bestRank = rank;
+    const benchmarks = publishedBenchmarks(effort.benchmarks);
+    const existing = groups.get(label);
+    if (existing === undefined) {
+      order.push(label);
+      groups.set(label, {
+        pageLabel: label,
+        sourceUrl: effort.sourceUrl,
+        intelligence: effort.intelligence,
+        inputUsdPerMillion: effort.inputUsdPerMillion,
+        outputUsdPerMillion: effort.outputUsdPerMillion,
+        ttftSeconds: effort.ttftSeconds,
+        contextTokens: effort.contextTokens,
+        benchmarks,
+      });
+      continue;
     }
+    existing.benchmarks.push(...benchmarks);
+    if (existing.sourceUrl === null) {
+      existing.sourceUrl = effort.sourceUrl;
+    }
+    existing.intelligence = fillBlank(existing.intelligence, effort.intelligence);
+    existing.inputUsdPerMillion = fillBlank(existing.inputUsdPerMillion, effort.inputUsdPerMillion);
+    existing.outputUsdPerMillion = fillBlank(existing.outputUsdPerMillion, effort.outputUsdPerMillion);
+    existing.ttftSeconds = fillBlank(existing.ttftSeconds, effort.ttftSeconds);
+    existing.contextTokens = fillBlank(existing.contextTokens, effort.contextTokens);
+  }
+  return order.flatMap((label) => {
+    const effort = groups.get(label);
+    return effort === undefined ? [] : [effort];
   });
-  if (bestIndex < 0) {
-    return null;
-  }
-  const effort = efforts[bestIndex];
-  if (effort === undefined) {
-    return null;
-  }
-  return { effort, index: bestIndex };
 }
 
-export function selectReference(efforts: readonly OfficialEffort[]): OfficialEffort | null {
-  return pickEffort(efforts, hasSheetDatum)?.effort ?? null;
+export function namedEffortsOf(catalogId: string): NamedEffort[] {
+  const model = officialById.get(catalogId);
+  if (model === undefined) {
+    return [];
+  }
+  return namedEfforts(model.efforts);
 }
 
-export function selectCoding(
-  efforts: readonly OfficialEffort[],
-  column: CodingColumn,
-): PublishedCoding | null {
-  const fullExists = hasFullSwePro(efforts);
-  const picked = pickEffort(efforts, (effort) =>
-    effort.benchmarks.some((bench) => matchesColumn(bench, column, fullExists)),
-  );
-  if (picked === null) {
-    return null;
-  }
-  const bench = picked.effort.benchmarks.find((item) => matchesColumn(item, column, fullExists));
+export function codingInEffort(effort: OfficialEffort, column: CodingColumn): PublishedCoding | null {
+  const benchmarks = publishedBenchmarks(effort.benchmarks);
+  const fullExists = benchmarks.some((bench) => isSweProName(bench.name) && variantKind(bench.variant) === "full");
+  const bench = benchmarks.find((item) => matchesColumn(item, column, fullExists));
   if (bench === undefined) {
     return null;
   }
@@ -330,42 +337,6 @@ export function selectCoding(
     score: bench.score,
     unit: bench.unit,
     variant: bench.variant,
-    pageLabel: picked.effort.pageLabel,
+    pageLabel: bench.pageLabel,
   };
-}
-
-export function referenceSheet(catalogId: string): OfficialSheet | null {
-  const model = officialById.get(catalogId);
-  if (model === undefined) {
-    return null;
-  }
-  const effort = selectReference(model.efforts);
-  if (effort === null) {
-    return null;
-  }
-  return {
-    pageLabel: effort.pageLabel,
-    sourceUrl: effort.sourceUrl,
-    intelligence: effort.intelligence,
-    ttftSeconds: effort.ttftSeconds,
-    contextTokens: effort.contextTokens,
-    inputUsdPerMillion: effort.inputUsdPerMillion,
-    outputUsdPerMillion: effort.outputUsdPerMillion,
-  };
-}
-
-export function referenceEffortIndex(catalogId: string): number | null {
-  const model = officialById.get(catalogId);
-  if (model === undefined) {
-    return null;
-  }
-  return pickEffort(model.efforts, hasSheetDatum)?.index ?? null;
-}
-
-export function codingPublished(catalogId: string, column: CodingColumn): PublishedCoding | null {
-  const model = officialById.get(catalogId);
-  if (model === undefined) {
-    return null;
-  }
-  return selectCoding(model.efforts, column);
 }

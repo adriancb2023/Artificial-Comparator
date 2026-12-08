@@ -386,7 +386,198 @@
       "outputTokensPerSec": 236,
       "ttftSeconds": 44.18,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 29.3,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 28.8,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 18.1,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 51.7,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 45.5,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 29.9,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 42.7,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 22.6,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 47.5,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 36,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 18.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 2.8,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 28.8,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 15,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 78.3,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 33.77,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 60.85,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1523,
+          "unit": "elo",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1521,
+          "unit": "elo",
+          "pageLabel": "Claude Haiku 5.5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Claude Haiku 5.5 (High)",
@@ -418,6 +609,196 @@
           "variant": "hard",
           "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
           "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 21.7,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 22.7,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 10,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 48.7,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 43.6,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 23.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 37.3,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 18.6,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 45,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 33.7,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 17.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 1.1,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 23.7,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 15,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 77.3,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 31.83,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 61.08,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1427,
+          "unit": "elo",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1439,
+          "unit": "elo",
+          "pageLabel": "Claude Haiku 5.5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
         }
       ]
     },
@@ -431,7 +812,198 @@
       "outputTokensPerSec": 216,
       "ttftSeconds": 10.04,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 15.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 15.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 7.1,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 49,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 40.4,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 16.1,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 33.8,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 12.9,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 30.5,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 28.6,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 15.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 0.6,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 16.8,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 16.1,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 77.3,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 31.73,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 59.62,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1286,
+          "unit": "elo",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1363,
+          "unit": "elo",
+          "pageLabel": "Claude Haiku 5.5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Claude Haiku 5.5 (Low)",
@@ -443,7 +1015,198 @@
       "outputTokensPerSec": 216,
       "ttftSeconds": 6.5,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 12.6,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 12.6,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 1.9,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 49.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 29.3,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 8,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 27,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 9.1,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 21.5,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 22.9,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 11.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 1.7,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 14.1,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 12.2,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 72,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 30.37,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 59.5,
+          "unit": "percent",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1133,
+          "unit": "elo",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1110,
+          "unit": "elo",
+          "pageLabel": "Claude Haiku 5.5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-haiku-5-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

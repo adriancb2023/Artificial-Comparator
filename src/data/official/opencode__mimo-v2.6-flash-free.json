@@ -23,7 +23,7 @@
       "outputUsdPerMillion": 0.28,
       "publishedBlendUsd": 0.058,
       "outputTokensPerSec": 36,
-      "ttftSeconds": null,
+      "ttftSeconds": 34.18,
       "contextTokens": 1000000,
       "benchmarks": [
         {
@@ -373,6 +373,26 @@
           "variant": null,
           "sourceUrl": "https://www.tbench.ai/leaderboard",
           "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 16.1,
+          "unit": "percent",
+          "pageLabel": "none",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://www.tbench.ai/?version=4.0",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 76.40,
+          "unit": "percent",
+          "pageLabel": "none",
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
         }
       ]
     }

@@ -28,13 +28,13 @@ export function Methodology() {
         La tabla no muestra un coste ni un tiempo de tarea calculados. Esas cifras no entran en la comparación, el duelo, la ficha ni la vista de subagentes. No hay una media de benchmarks ni un índice único de código.
       </p>
       <p>
-        Cada columna de código usa el nombre publicado de la prueba. Si varios esfuerzos traen esa prueba, la celda muestra la cifra del pageLabel más alto, en el orden max, xhigh, high, medium, low. No se elige la cifra más alta. Terminal-Bench 4.1 no entra en Terminal difícil. La variante hard de SWE-bench Pro no entra en Ing. difícil. Esas filas se quedan en la ficha. Si la unidad es rate o ratio, el número se muestra tal cual.
+        Hay una fila por esfuerzo con pageLabel publicado. La celda solo usa lo que ese esfuerzo publica. Si ese esfuerzo no trae el dato, dice No publicado. Una cifra de otro esfuerzo no se copia, tampoco la de un pageLabel vacío. Esos benchmarks no forman una fila.
       </p>
       <p>
-        Inteligencia, TTFT, contexto y las tarifas de entrada y de salida salen del mismo esfuerzo: el pageLabel más alto que publica al menos uno de esos datos. Si ese esfuerzo no trae inteligencia, la celda queda en No publicado aunque otro esfuerzo sí la publique. El TTFT se muestra en segundos. La ficha lista cada esfuerzo con lo que publica.
+        Cada columna de código empareja el nombre publicado: SWE-bench Verified, LiveCodeBench, Terminal-Bench 2.1, SWE-bench Pro en variante full (o sin variante si no hay full; la variante hard no entra), DeepSWE, DeepSWE 1.1 o DeepSWE pass@1, y Terminal-Bench 4.0. Terminal-Bench 4.1 no entra en Terminal difícil; se ve en la ficha de ese mismo esfuerzo. Si la unidad es rate o ratio, el número se muestra tal cual. El TTFT se muestra en segundos.
       </p>
       <p>
-        La licencia, el creador y los productos salen del catálogo. El catálogo son los modelos de la tabla de GitHub Copilot del 8 dic 2026, más Composer 2.5 en Cursor. Un coste 0 es una tarifa publicada, no un hueco. Comparar dos modelos es mirar la misma columna, por ejemplo Terminal o Ing. software.
+        La licencia, el creador y los productos salen del catálogo, por catalogId. El catálogo son los modelos de la tabla de GitHub Copilot del 8 dic 2026, más Composer 2.5 en Cursor. Un coste 0 es una tarifa publicada, no un hueco. Comparar dos filas es mirar la misma columna, por ejemplo Terminal o Ing. software.
       </p>
       <h2>Fuentes sincronizadas el {status.syncedAt}</h2>
       <ul>

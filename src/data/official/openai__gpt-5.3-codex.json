@@ -13,7 +13,28 @@
       "outputTokensPerSec": 81.1577540589508,
       "ttftSeconds": 44.0812355932127,
       "contextTokens": 400000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "SWE-bench Verified",
+          "score": 78,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01"
+        },
+        {
+          "name": "LiveCodeBench",
+          "score": 87.31,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+          "asOf": "2026-09-01"
+        }
+      ]
     },
     {
       "pageLabel": null,

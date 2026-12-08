@@ -23,7 +23,7 @@
       "outputUsdPerMillion": 0.28,
       "publishedBlendUsd": 0.0442,
       "outputTokensPerSec": 152,
-      "ttftSeconds": null,
+      "ttftSeconds": 28.4,
       "contextTokens": 1048576,
       "benchmarks": [
         {
@@ -170,7 +170,7 @@
       "publishedBlendUsd": null,
       "outputTokensPerSec": null,
       "ttftSeconds": null,
-      "contextTokens": null,
+      "contextTokens": 1048576,
       "benchmarks": [
         {
           "name": "Terminal-Bench 4.1",
@@ -180,6 +180,39 @@
           "harness": "mini-swe-agent",
           "variant": null,
           "sourceUrl": "https://www.tbench.ai/leaderboard",
+          "asOf": null
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://huggingface.co/tencent/Hy4-flash",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "DeepSWE 1.1",
+          "score": 64.6,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/tencent/Hy4-flash",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 19.2,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Claude Code",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/tencent/Hy4-flash",
           "asOf": null
         }
       ]

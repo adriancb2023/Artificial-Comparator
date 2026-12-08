@@ -406,7 +406,198 @@
       "outputTokensPerSec": 111,
       "ttftSeconds": 75.15,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 59.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 59.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 61.9,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 65,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 53.5,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 44.2,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 57.5,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 31.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 67.5,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 65,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 26.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 64,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 25,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 84.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 87,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 65.53,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 35.01,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1839,
+          "unit": "elo",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1755,
+          "unit": "elo",
+          "pageLabel": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
@@ -418,7 +609,208 @@
       "outputTokensPerSec": 110,
       "ttftSeconds": 25.69,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 56.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 56.1,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 49,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 60.4,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 54,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 35.9,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 55.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 30.9,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 59.5,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 63.2,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 28.8,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 55.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 15,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 82.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 86,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 64.83,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 36.11,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1710,
+          "unit": "elo",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1680,
+          "unit": "elo",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 87.64,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (High, Default Fallback)",
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        }
+      ]
     },
     {
       "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
@@ -430,7 +822,198 @@
       "outputTokensPerSec": 111,
       "ttftSeconds": 15.59,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 52.5,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 53,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 43.3,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 59.3,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 57.1,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 33.1,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 54.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 27.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 54,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 61.2,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 25.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 51.4,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 22.2,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 84.3,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 86,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 63.9,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 33.15,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1592,
+          "unit": "elo",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1614,
+          "unit": "elo",
+          "pageLabel": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
@@ -442,7 +1025,198 @@
       "outputTokensPerSec": 107,
       "ttftSeconds": 5.68,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 31.3,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 31.3,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 24.3,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 58.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 42.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 15.8,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 48.3,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 17.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 36,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 52.9,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 25.6,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 41.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 19.4,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 80.7,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 85,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 63.33,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 33.73,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1242,
+          "unit": "elo",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1277,
+          "unit": "elo",
+          "pageLabel": "Claude Opus 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-opus-5-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

@@ -13,7 +13,38 @@
       "outputTokensPerSec": 155.281004659578,
       "ttftSeconds": 48.3999871911095,
       "contextTokens": 400000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 60.6741573033708,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-4-nano",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 0.505050505050505,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-4-nano",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 0.505050505050505,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-4-nano",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Medium",

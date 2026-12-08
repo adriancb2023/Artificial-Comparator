@@ -366,7 +366,208 @@
       "outputTokensPerSec": 110,
       "ttftSeconds": 64.81,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 61.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 61.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 67.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 65.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 55.5,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 47.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 68.9,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 35.7,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 73.5,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 74.2,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 21.4,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 3.9,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 59.7,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 68.1,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 75.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 82.7,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 78.03,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 39.61,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1754,
+          "unit": "elo",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1734,
+          "unit": "elo",
+          "pageLabel": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
@@ -378,7 +579,208 @@
       "outputTokensPerSec": 107,
       "ttftSeconds": 24.43,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 59.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 60.1,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 70,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 59.5,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 55.9,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 49.1,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 66.2,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 32.9,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 73,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 71.4,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 21.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 4.7,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 59.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 67.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 73.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 83.3,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 77.23,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 42.02,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1719,
+          "unit": "elo",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1674,
+          "unit": "elo",
+          "pageLabel": "Claude Fable 5.2 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
@@ -390,7 +792,208 @@
       "outputTokensPerSec": 108,
       "ttftSeconds": 11.41,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 55.1,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 54.5,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 60.5,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 59.7,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 64,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 41.3,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 61.9,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 30.9,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 61.5,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 68.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 23.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 6.4,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 60.2,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 67,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 66.3,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 80,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 76.97,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 41.53,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1595,
+          "unit": "elo",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1621,
+          "unit": "elo",
+          "pageLabel": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
@@ -402,7 +1005,208 @@
       "outputTokensPerSec": 109,
       "ttftSeconds": 8.55,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.5,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 54.5,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 53.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 57.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 60.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 38.4,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 59.7,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 29.4,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 60,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 68,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 26.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "Harvey LAB-AA v1.1",
+          "score": 4.2,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench",
+          "score": 60.4,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HealthBench Professional",
+          "score": 66.9,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 60.8,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 80,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 76.3,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 43.6,
+          "unit": "percent",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1548,
+          "unit": "elo",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1564,
+          "unit": "elo",
+          "pageLabel": "Claude Fable 5.2 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-fable-5-2",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

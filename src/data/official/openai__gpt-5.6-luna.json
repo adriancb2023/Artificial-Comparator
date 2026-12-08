@@ -25,7 +25,7 @@
           "asOf": null
         },
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.671875,
           "unit": "rate",
           "pageLabel": "max",
@@ -33,6 +33,56 @@
           "variant": null,
           "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 80.8988764044944,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 11.6161616161616,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 11.6161616161616,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.9026548672566371,
+          "unit": "rate",
+          "pageLabel": "max",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 93,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01"
         }
       ]
     },
@@ -48,8 +98,48 @@
       "contextTokens": 1000000,
       "benchmarks": [
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.5685840707964602,
+          "unit": "rate",
+          "pageLabel": "xhigh",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 77.9026217228464,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 3.53535353535354,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 3.53535353535354,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.7876106194690266,
           "unit": "rate",
           "pageLabel": "xhigh",
           "harness": "mini-swe-agent",
@@ -71,8 +161,48 @@
       "contextTokens": 1000000,
       "benchmarks": [
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.4424778761061947,
+          "unit": "rate",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 69.6629213483146,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 2.52525252525253,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 2.52525252525253,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.7522123893805309,
           "unit": "rate",
           "pageLabel": "high",
           "harness": "mini-swe-agent",
@@ -94,8 +224,48 @@
       "contextTokens": 1000000,
       "benchmarks": [
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.11283185840707964,
+          "unit": "rate",
+          "pageLabel": "medium",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 53.1835205992509,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 0.505050505050505,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 0.505050505050505,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.2743362831858407,
           "unit": "rate",
           "pageLabel": "medium",
           "harness": "mini-swe-agent",
@@ -117,8 +287,48 @@
       "contextTokens": 1000000,
       "benchmarks": [
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.015486725663716814,
+          "unit": "rate",
+          "pageLabel": "low",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 43.4456928838951,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 0,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 0,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.04424778761061947,
           "unit": "rate",
           "pageLabel": "low",
           "harness": "mini-swe-agent",
@@ -138,7 +348,38 @@
       "outputTokensPerSec": 99.8700949936615,
       "ttftSeconds": 1.1949194736908,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 38.9513108614232,
+          "unit": "percent",
+          "pageLabel": "Non-reasoning",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 1.01010101010101,
+          "unit": "percent",
+          "pageLabel": "Non-reasoning",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 1.01010101010101,
+          "unit": "percent",
+          "pageLabel": "Non-reasoning",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-5-6-luna",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

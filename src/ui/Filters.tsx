@@ -158,7 +158,7 @@ export function Filters(props: {
         </label>
       </div>
       <p className="count">
-        {props.count} de {props.total} modelos
+        {props.count} de {props.total} filas
       </p>
     </section>
   );

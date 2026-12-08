@@ -7,8 +7,8 @@
       "pageLabel": "max",
       "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf?v=2",
       "intelligence": null,
-      "inputUsdPerMillion": null,
-      "outputUsdPerMillion": null,
+      "inputUsdPerMillion": 0.05,
+      "outputUsdPerMillion": 0.25,
       "publishedBlendUsd": null,
       "outputTokensPerSec": null,
       "ttftSeconds": null,
@@ -25,7 +25,7 @@
           "asOf": "2026-11-17"
         },
         {
-          "name": "TerminalBench 2.1",
+          "name": "Terminal-Bench 2.1",
           "score": 78.3,
           "unit": "percent",
           "pageLabel": "max",

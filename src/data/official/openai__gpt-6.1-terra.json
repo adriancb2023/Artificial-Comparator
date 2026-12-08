@@ -23,6 +23,26 @@
           "variant": null,
           "sourceUrl": "https://www.tbench.ai/leaderboard",
           "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 55.5555555555556,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 56.5656565656566,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
         }
       ]
     },
@@ -36,7 +56,28 @@
       "outputTokensPerSec": 62.1538383853373,
       "ttftSeconds": 36.7456566828485,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 46.4646464646465,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 46.4646464646465,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "High",
@@ -48,7 +89,28 @@
       "outputTokensPerSec": 60.9341152528858,
       "ttftSeconds": 12.2228582736338,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 41.9191919191919,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 42.9292929292929,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Medium",
@@ -60,7 +122,28 @@
       "outputTokensPerSec": 61.8774011486225,
       "ttftSeconds": 4.97290513915313,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 32.3232323232323,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 31.8181818181818,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Low",
@@ -72,7 +155,28 @@
       "outputTokensPerSec": 59.6499001187884,
       "ttftSeconds": 2.87899780239231,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 15.1515151515152,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 15.1515151515152,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Non-reasoning",
@@ -84,7 +188,28 @@
       "outputTokensPerSec": 60.6542256427027,
       "ttftSeconds": 2.24650726423013,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 26.7676767676768,
+          "unit": "percent",
+          "pageLabel": "Non-reasoning",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 26.2626262626263,
+          "unit": "percent",
+          "pageLabel": "Non-reasoning",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-terra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

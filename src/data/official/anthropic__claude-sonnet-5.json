@@ -223,6 +223,16 @@
           "variant": null,
           "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22"
+        },
+        {
+          "name": "LiveCodeBench",
+          "score": 82.43,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+          "asOf": "2026-09-01"
         }
       ]
     },
@@ -276,6 +286,126 @@
           "variant": null,
           "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 7.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 7.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 54.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 39,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 15.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 34.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 12.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 5.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 76.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "EnterpriseOps-Gym-AA",
+          "score": 43.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1368,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1271,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (Xhigh)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
         }
       ]
     },
@@ -309,6 +439,126 @@
           "variant": null,
           "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 5.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 5.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 54.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 35.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 15.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 32.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 9.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 4.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 76.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1266,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1176,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 74.53,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (High)",
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
         }
       ]
     },
@@ -342,6 +592,116 @@
           "variant": null,
           "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 2,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 2,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 51.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 30,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 8.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 27.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 11.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 73.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1169,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1059,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (Medium)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
         }
       ]
     },
@@ -375,6 +735,116 @@
           "variant": null,
           "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 2.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 2.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 50.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 21.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 4.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 19.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 9.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 6.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 67.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1078,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 930,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (Low)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
         }
       ]
     },
@@ -388,7 +858,88 @@
       "outputTokensPerSec": 93,
       "ttftSeconds": 1.42,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 75.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Non-reasoning, High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 19,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Non-reasoning, High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GPQA Diamond",
+          "score": 80,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Non-reasoning, High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 1.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Non-reasoning, High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 70,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Non-reasoning, High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "MMMU-Pro",
+          "score": 72,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Non-reasoning, High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "𝜏³-Banking",
+          "score": 15.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5 (Non-reasoning, High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1222,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5 (Non-reasoning, High)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

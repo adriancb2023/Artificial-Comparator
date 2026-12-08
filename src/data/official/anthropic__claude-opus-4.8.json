@@ -233,6 +233,16 @@
           "variant": null,
           "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22"
+        },
+        {
+          "name": "LiveCodeBench",
+          "score": 87.82,
+          "unit": "percent",
+          "pageLabel": "Claude Opus 4.8 (Max)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+          "asOf": "2026-09-01"
         }
       ]
     },
@@ -352,12 +362,12 @@
       "pageLabel": "xhigh",
       "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
       "intelligence": null,
-      "inputUsdPerMillion": null,
-      "outputUsdPerMillion": null,
+      "inputUsdPerMillion": 5,
+      "outputUsdPerMillion": 25,
       "publishedBlendUsd": null,
       "outputTokensPerSec": null,
       "ttftSeconds": null,
-      "contextTokens": null,
+      "contextTokens": 1000000,
       "benchmarks": [
         {
           "name": "DeepSWE pass@1",
@@ -385,12 +395,12 @@
       "pageLabel": "high",
       "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
       "intelligence": null,
-      "inputUsdPerMillion": null,
-      "outputUsdPerMillion": null,
+      "inputUsdPerMillion": 5,
+      "outputUsdPerMillion": 25,
       "publishedBlendUsd": null,
       "outputTokensPerSec": null,
       "ttftSeconds": null,
-      "contextTokens": null,
+      "contextTokens": 1000000,
       "benchmarks": [
         {
           "name": "DeepSWE pass@1",
@@ -418,12 +428,12 @@
       "pageLabel": "medium",
       "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
       "intelligence": null,
-      "inputUsdPerMillion": null,
-      "outputUsdPerMillion": null,
+      "inputUsdPerMillion": 5,
+      "outputUsdPerMillion": 25,
       "publishedBlendUsd": null,
       "outputTokensPerSec": null,
       "ttftSeconds": null,
-      "contextTokens": null,
+      "contextTokens": 1000000,
       "benchmarks": [
         {
           "name": "DeepSWE pass@1",
@@ -451,12 +461,12 @@
       "pageLabel": "low",
       "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
       "intelligence": null,
-      "inputUsdPerMillion": null,
-      "outputUsdPerMillion": null,
+      "inputUsdPerMillion": 5,
+      "outputUsdPerMillion": 25,
       "publishedBlendUsd": null,
       "outputTokensPerSec": null,
       "ttftSeconds": null,
-      "contextTokens": null,
+      "contextTokens": 1000000,
       "benchmarks": [
         {
           "name": "DeepSWE pass@1",

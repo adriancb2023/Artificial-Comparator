@@ -23,6 +23,26 @@
           "variant": null,
           "sourceUrl": "https://www.tbench.ai/leaderboard",
           "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 56.0606060606061,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 56.5656565656566,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
         }
       ]
     },
@@ -46,6 +66,26 @@
           "variant": "full",
           "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
           "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.040404040404,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 53.5353535353535,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
         }
       ]
     },
@@ -59,7 +99,28 @@
       "outputTokensPerSec": 47.6052493355017,
       "ttftSeconds": 42.7052938072488,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 51.5151515151515,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 51.010101010101,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Medium",
@@ -71,7 +132,28 @@
       "outputTokensPerSec": 49.2856538441814,
       "ttftSeconds": 6.02222577983337,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 47.979797979798,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 47.979797979798,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Low",
@@ -83,7 +165,28 @@
       "outputTokensPerSec": 49.8468399915585,
       "ttftSeconds": 2.67580398672802,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 30.8080808080808,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 30.8080808080808,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-1-sol",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

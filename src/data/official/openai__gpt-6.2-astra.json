@@ -23,6 +23,26 @@
           "variant": null,
           "sourceUrl": "https://www.tbench.ai/leaderboard",
           "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 64.1414141414141,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 64.6464646464647,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
         }
       ]
     },
@@ -36,7 +56,28 @@
       "outputTokensPerSec": 37.2815286534811,
       "ttftSeconds": 70.4153299772579,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 64.1414141414141,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 66.1616161616162,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "High",
@@ -48,7 +89,28 @@
       "outputTokensPerSec": 37.5950402655036,
       "ttftSeconds": 30.4215847990002,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 60.1010101010101,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 62.1212121212121,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Medium",
@@ -60,7 +122,28 @@
       "outputTokensPerSec": 38.6088961765204,
       "ttftSeconds": 5.1546733725867,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 58.5858585858586,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 59.0909090909091,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Low",
@@ -72,7 +155,28 @@
       "outputTokensPerSec": 36.343790830605,
       "ttftSeconds": 3.65634168503957,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 51.010101010101,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 51.010101010101,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-2-astra",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

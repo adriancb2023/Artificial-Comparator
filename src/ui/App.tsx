@@ -3,6 +3,7 @@ import { catalog } from "../domain/catalog";
 import type { Assignment } from "../domain/flow";
 import {
   applyQuery,
+  catalogRows,
   defaultSortDirection,
   INITIAL_FILTERS,
   toggleSelection,
@@ -39,8 +40,9 @@ export function App() {
   const [taskSize, setTaskSize] = useState<TaskSize>("medium");
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
   const [detailId, setDetailId] = useState<string | null>(null);
-  const [duelLeft, setDuelLeft] = useState(catalog[0]?.id ?? "");
-  const [duelRight, setDuelRight] = useState(catalog[1]?.id ?? catalog[0]?.id ?? "");
+  const allRows = catalogRows(catalog);
+  const [duelLeft, setDuelLeft] = useState(allRows[0]?.id ?? "");
+  const [duelRight, setDuelRight] = useState(allRows[1]?.id ?? allRows[0]?.id ?? "");
   const firstId = catalog[0]?.id ?? "";
   const [assignment, setAssignment] = useState<Assignment>({
     planner: firstId,
@@ -62,10 +64,10 @@ export function App() {
     setDirection(defaultSortDirection(key));
   }
   const selected = selectedIds.flatMap((id) => {
-    const model = catalog.find((item) => item.id === id);
-    return model === undefined ? [] : [model];
+    const row = allRows.find((item) => item.id === id);
+    return row === undefined ? [] : [row];
   });
-  const detail = catalog.find((model) => model.id === detailId) ?? null;
+  const detail = allRows.find((row) => row.id === detailId) ?? null;
 
   function resetFilters() {
     setFilters(INITIAL_FILTERS);
@@ -88,7 +90,7 @@ export function App() {
       <header className="top">
         <div>
           <h1>Comparador de código</h1>
-          <p>Las cifras salen del JSON oficial de cada modelo. Si el dato no está, la celda dice No publicado.</p>
+          <p>Hay una fila por esfuerzo. Cada celda usa solo lo que ese esfuerzo publica. Si el dato no está, dice No publicado.</p>
         </div>
         <nav className="nav" aria-label="Vistas">
           <button type="button" className={mode === "table" ? "chip-active" : undefined} onClick={() => setMode("table")}>Catálogo</button>
@@ -102,14 +104,14 @@ export function App() {
         {mode === "methodology" ? <Methodology /> : null}
         {mode === "compare" ? (
           selected.length < 2 ? (
-            <p className="empty">Marca al menos dos modelos en el catálogo.</p>
+            <p className="empty">Marca al menos dos filas en el catálogo.</p>
           ) : (
-            <CompareView models={selected} onBack={() => setMode("table")} />
+            <CompareView rows={selected} onBack={() => setMode("table")} />
           )
         ) : null}
         {mode === "duel" ? (
           <DuelView
-            models={catalog}
+            rows={allRows}
             leftId={duelLeft}
             rightId={duelRight}
             onLeft={setDuelLeft}
@@ -135,7 +137,7 @@ export function App() {
               sort={sort}
               taskSize={taskSize}
               count={rows.length}
-              total={catalog.length}
+              total={allRows.length}
               maxTtftText={maxTtftText}
               onLicense={(license) => setFilters({ ...filters, license })}
               onSurface={(surface) => setFilters({ ...filters, surface })}
@@ -153,14 +155,14 @@ export function App() {
             />
             {rows.length === 0 ? (
               <div className="empty">
-                <p>Ningún modelo pasa estos filtros.</p>
+                <p>Ninguna fila pasa estos filtros.</p>
                 <button type="button" onClick={resetFilters}>
                   Quitar filtros
                 </button>
               </div>
             ) : (
               <ModelTable
-                models={rows}
+                rows={rows}
                 selectedIds={selectedIds}
                 detailId={detailId}
                 sort={sort}
@@ -170,7 +172,7 @@ export function App() {
                 onOpen={(id) => setDetailId(detailId === id ? null : id)}
                 onDuel={(id) => {
                   setDuelLeft(id);
-                  const other = catalog.find((model) => model.id !== id);
+                  const other = allRows.find((row) => row.id !== id);
                   if (other) {
                     setDuelRight(other.id);
                   }
@@ -182,7 +184,7 @@ export function App() {
                 }}
               />
             )}
-            {detail !== null ? <Detail model={detail} onClose={() => setDetailId(null)} /> : null}
+            {detail !== null ? <Detail row={detail} onClose={() => setDetailId(null)} /> : null}
           </>
         ) : null}
       </main>

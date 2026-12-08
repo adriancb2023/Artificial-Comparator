@@ -406,6 +406,186 @@
           "variant": "hard",
           "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
           "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 57.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 56.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 52.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 57.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 46.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 35.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 50,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 31.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 57.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 65.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 24.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 44.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 20.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 79.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 50.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 38.29,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1745,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1734,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
         }
       ]
     },
@@ -419,7 +599,198 @@
       "outputTokensPerSec": 137,
       "ttftSeconds": 9.47,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 43.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 43.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 34.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 53.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 44.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 25.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 45.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 24.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 51.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 59.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 25.2,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 33.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 18.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 78,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 50.33,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 36.38,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1552,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1632,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 83.15,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        }
+      ]
     },
     {
       "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
@@ -431,7 +802,268 @@
       "outputTokensPerSec": 136,
       "ttftSeconds": 4.34,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 29.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 30.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 16.2,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 52.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 29.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 11,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 39.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 16.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 33.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 54.9,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 20.2,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 23.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 17.8,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 76.3,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 45.77,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 49.97,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1329,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1436,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Conviction Score",
+          "score": 38,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Expressiveness Score",
+          "score": 43,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Imagination Score",
+          "score": 83,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Informativeness Score",
+          "score": 60,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Organization Score",
+          "score": 59,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Slop Score",
+          "score": 37,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Transparency Score",
+          "score": 85,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-PersonalityBench: Warmth Score",
+          "score": 66,
+          "unit": "percentile",
+          "pageLabel": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
@@ -443,7 +1075,188 @@
       "outputTokensPerSec": 137,
       "ttftSeconds": 2.41,
       "contextTokens": 1000000,
-      "benchmarks": []
+      "benchmarks": [
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 20.7,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 20.2,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench-Science 0.1",
+          "score": 10.5,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "SciCode",
+          "score": 49.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode 1.1",
+          "score": 26.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "FrontierCode-AA 2.0",
+          "score": 7.1,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "Humanity's Last Exam",
+          "score": 36.2,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt",
+          "score": 11.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "CritPt v2 (Hard Subset)",
+          "score": 26,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AutomationBench-AA",
+          "score": 49.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDP.pdf",
+          "score": 16,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "HLE-Diamond",
+          "score": 20.6,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "MLCR-AA",
+          "score": 19.4,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-LCR v1.1",
+          "score": 76,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Accuracy",
+          "score": 46,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Omniscience v1.1 Non-Hallucination Rate",
+          "score": 52.35,
+          "unit": "percent",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "GDPval-AA v2.1",
+          "score": 1185,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        },
+        {
+          "name": "AA-Briefcase v1.1",
+          "score": 1267,
+          "unit": "elo",
+          "pageLabel": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/claude-sonnet-5-5",
+          "asOf": null
+        }
+      ]
     },
     {
       "pageLabel": null,

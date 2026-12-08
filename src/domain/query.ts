@@ -1,6 +1,6 @@
 import { categoryScore } from "./coding-categories";
 import { focusMean, headline, referenceProvider } from "./metrics";
-import { hasOfficial, referenceSheet } from "./official";
+import { effortRowId, hasOfficial, namedEffortsOf, type OfficialEffort } from "./official";
 import type { Focus, ModalityIn, Model, Surface } from "./schema";
 
 export type FocusFilter = "all" | Focus;
@@ -45,9 +45,44 @@ export const INITIAL_FILTERS: Filters = {
   maxTtftSeconds: null,
 };
 
+export type CatalogRow = {
+  id: string;
+  model: Model;
+  effortLabel: string | null;
+  effort: OfficialEffort | null;
+};
+
 export type Toggle =
   | { ok: true; ids: string[] }
   | { ok: false; reason: "limit" };
+
+export function catalogRows(models: readonly Model[]): CatalogRow[] {
+  const rows: CatalogRow[] = [];
+  for (const model of models) {
+    const efforts = namedEffortsOf(model.id);
+    if (efforts.length > 0) {
+      for (const effort of efforts) {
+        rows.push({
+          id: effortRowId(model.id, effort.pageLabel),
+          model,
+          effortLabel: effort.pageLabel,
+          effort,
+        });
+      }
+      continue;
+    }
+    if (hasOfficial(model.id)) {
+      continue;
+    }
+    rows.push({
+      id: model.id,
+      model,
+      effortLabel: null,
+      effort: null,
+    });
+  }
+  return rows;
+}
 
 export function toggleSelection(ids: readonly string[], id: string): Toggle {
   if (ids.includes(id)) {
@@ -107,14 +142,14 @@ function compareNullable(
   return direction === "asc" ? diff : -diff;
 }
 
-function sortText(model: Model, sort: "name" | "license" | "creator"): string {
+function sortText(row: CatalogRow, sort: "name" | "license" | "creator"): string {
   switch (sort) {
     case "name":
-      return model.name;
+      return row.model.name;
     case "license":
-      return model.license.kind === "open-weights" ? model.license.name : "Propietaria";
+      return row.model.license.kind === "open-weights" ? row.model.license.name : "Propietaria";
     case "creator":
-      return model.creator;
+      return row.model.creator;
     default: {
       const exhaustive: never = sort;
       return exhaustive;
@@ -122,31 +157,28 @@ function sortText(model: Model, sort: "name" | "license" | "creator"): string {
   }
 }
 
-function sortValue(model: Model, filters: Filters, sort: SortKey): number | null {
-  const metrics = headline(model);
+function sortValue(row: CatalogRow, filters: Filters, sort: SortKey): number | null {
+  const metrics = headline(row.model);
   switch (sort) {
     case "coding":
       if (filters.focus === "all") {
         return metrics.coding?.value ?? null;
       }
-      return focusMean(model.benchmarks, filters.focus);
+      return focusMean(row.model.benchmarks, filters.focus);
     case "intelligence":
-      if (hasOfficial(model.id)) {
-        return referenceSheet(model.id)?.intelligence ?? null;
-      }
-      return model.intelligence?.value ?? null;
+      return publishedIntelligence(row);
     case "cost":
       return metrics.cost?.value ?? null;
     case "duration":
       return metrics.duration?.value ?? null;
     case "ttft":
-      return publishedTtftSeconds(model);
+      return publishedTtftSeconds(row);
     case "inputPrice":
-      return publishedInputUsd(model);
+      return publishedInputUsd(row);
     case "outputPrice":
-      return publishedOutputUsd(model);
+      return publishedOutputUsd(row);
     case "context":
-      return publishedContextTokens(model);
+      return publishedContextTokens(row);
     case "balance":
       return metrics.balance;
     case "sweVerified":
@@ -155,7 +187,7 @@ function sortValue(model: Model, filters: Filters, sort: SortKey): number | null
     case "swePro":
     case "deepSwe":
     case "terminal40":
-      return categoryScore(model, sort);
+      return categoryScore(row.model, sort, row.effort);
     case "name":
     case "license":
     case "creator":
@@ -167,56 +199,63 @@ function sortValue(model: Model, filters: Filters, sort: SortKey): number | null
   }
 }
 
-function publishedContextTokens(model: Model): number | null {
-  if (hasOfficial(model.id)) {
-    return referenceSheet(model.id)?.contextTokens ?? null;
+function publishedIntelligence(row: CatalogRow): number | null {
+  if (row.effort !== null) {
+    return row.effort.intelligence;
   }
-  return model.contextTokens?.value ?? null;
+  return row.model.intelligence?.value ?? null;
 }
 
-function publishedTtftSeconds(model: Model): number | null {
-  if (hasOfficial(model.id)) {
-    return referenceSheet(model.id)?.ttftSeconds ?? null;
+function publishedContextTokens(row: CatalogRow): number | null {
+  if (row.effort !== null) {
+    return row.effort.contextTokens;
   }
-  const ttft = referenceProvider(model).ttftMs;
+  return row.model.contextTokens?.value ?? null;
+}
+
+function publishedTtftSeconds(row: CatalogRow): number | null {
+  if (row.effort !== null) {
+    return row.effort.ttftSeconds;
+  }
+  const ttft = referenceProvider(row.model).ttftMs;
   return ttft === null ? null : ttft.value / 1000;
 }
 
-function publishedInputUsd(model: Model): number | null {
-  if (hasOfficial(model.id)) {
-    return referenceSheet(model.id)?.inputUsdPerMillion ?? null;
+function publishedInputUsd(row: CatalogRow): number | null {
+  if (row.effort !== null) {
+    return row.effort.inputUsdPerMillion;
   }
-  return referenceProvider(model).inputUsdPerMillion?.value ?? null;
+  return referenceProvider(row.model).inputUsdPerMillion?.value ?? null;
 }
 
-function publishedOutputUsd(model: Model): number | null {
-  if (hasOfficial(model.id)) {
-    return referenceSheet(model.id)?.outputUsdPerMillion ?? null;
+function publishedOutputUsd(row: CatalogRow): number | null {
+  if (row.effort !== null) {
+    return row.effort.outputUsdPerMillion;
   }
-  return referenceProvider(model).outputUsdPerMillion?.value ?? null;
+  return referenceProvider(row.model).outputUsdPerMillion?.value ?? null;
 }
 
-function matches(model: Model, filters: Filters): boolean {
-  if (filters.focus !== "all" && focusMean(model.benchmarks, filters.focus) === null) {
+function matches(row: CatalogRow, filters: Filters): boolean {
+  if (filters.focus !== "all" && focusMean(row.model.benchmarks, filters.focus) === null) {
     return false;
   }
-  if (filters.license !== "any" && model.license.kind !== filters.license) {
+  if (filters.license !== "any" && row.model.license.kind !== filters.license) {
     return false;
   }
-  if (filters.surface !== "any" && !model.surfaces.includes(filters.surface)) {
+  if (filters.surface !== "any" && !row.model.surfaces.includes(filters.surface)) {
     return false;
   }
-  if (filters.modality !== "any" && !model.inputModalities.includes(filters.modality)) {
+  if (filters.modality !== "any" && !row.model.inputModalities.includes(filters.modality)) {
     return false;
   }
   if (filters.minContextTokens > 0) {
-    const context = publishedContextTokens(model);
+    const context = publishedContextTokens(row);
     if (context === null || context < filters.minContextTokens) {
       return false;
     }
   }
   if (filters.maxTtftSeconds !== null) {
-    const ttft = publishedTtftSeconds(model);
+    const ttft = publishedTtftSeconds(row);
     if (ttft === null || ttft > filters.maxTtftSeconds) {
       return false;
     }
@@ -229,24 +268,24 @@ export function applyQuery(
   filters: Filters,
   sort: SortKey,
   direction: SortDirection = defaultSortDirection(sort),
-): Model[] {
-  return models
-    .filter((model) => matches(model, filters))
-    .map((model, index) => ({ model, index }))
+): CatalogRow[] {
+  return catalogRows(models)
+    .map((row, index) => ({ row, index }))
+    .filter((item) => matches(item.row, filters))
     .sort((left, right) => {
       const compared = isTextSort(sort)
         ? (() => {
-            const diff = sortText(left.model, sort).localeCompare(sortText(right.model, sort), "es", {
+            const diff = sortText(left.row, sort).localeCompare(sortText(right.row, sort), "es", {
               sensitivity: "base",
             });
             return direction === "asc" ? diff : -diff;
           })()
         : compareNullable(
-            sortValue(left.model, filters, sort),
-            sortValue(right.model, filters, sort),
+            sortValue(left.row, filters, sort),
+            sortValue(right.row, filters, sort),
             direction,
           );
       return compared === 0 ? left.index - right.index : compared;
     })
-    .map((item) => item.model);
+    .map((item) => item.row);
 }

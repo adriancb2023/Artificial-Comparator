@@ -10,7 +10,7 @@ export function PublishedFigure(props: {
   prominent?: boolean;
 }) {
   if (props.value === null) {
-    return <Missing title="El JSON oficial no trae este dato." />;
+    return <Missing title="Este esfuerzo no publica este dato." />;
   }
   const unit = props.kind === "score" ? (props.scoreUnit ?? null) : null;
   const showUnit = unit !== null && unit !== "percent";

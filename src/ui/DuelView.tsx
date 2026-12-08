@@ -1,33 +1,43 @@
-import { referenceSheet } from "../domain/official";
-import type { Model } from "../domain/schema";
+import type { CatalogRow } from "../domain/query";
 import { Missing } from "./Evidence";
 import { formatNumber } from "./format";
 
+function rowLabel(row: CatalogRow): string {
+  return row.effortLabel === null ? row.model.name : `${row.model.name} · ${row.effortLabel}`;
+}
+
+function intelligenceOf(row: CatalogRow): number | null {
+  if (row.effort !== null) {
+    return row.effort.intelligence;
+  }
+  return row.model.intelligence?.value ?? null;
+}
+
 export function DuelView(props: {
-  models: readonly Model[];
+  rows: readonly CatalogRow[];
   leftId: string;
   rightId: string;
   onLeft: (id: string) => void;
   onRight: (id: string) => void;
   onSwap: () => void;
 }) {
-  const left = props.models.find((model) => model.id === props.leftId) ?? props.models[0];
-  const right = props.models.find((model) => model.id === props.rightId) ?? props.models[1] ?? props.models[0];
+  const left = props.rows.find((row) => row.id === props.leftId) ?? props.rows[0];
+  const right = props.rows.find((row) => row.id === props.rightId) ?? props.rows[1] ?? props.rows[0];
   if (left === undefined || right === undefined) {
-    return <p>No hay modelos para el duelo.</p>;
+    return <p>No hay esfuerzos para el duelo.</p>;
   }
-  const leftIq = referenceSheet(left.id)?.intelligence ?? null;
-  const rightIq = referenceSheet(right.id)?.intelligence ?? null;
+  const leftIq = intelligenceOf(left);
+  const rightIq = intelligenceOf(right);
 
   return (
     <section className="duel">
       <div className="duel-picks">
         <label>
-          Modelo A
+          Esfuerzo A
           <select value={left.id} onChange={(event) => props.onLeft(event.target.value)}>
-            {props.models.map((model) => (
-              <option key={model.id} value={model.id}>
-                {model.name}
+            {props.rows.map((row) => (
+              <option key={row.id} value={row.id}>
+                {rowLabel(row)}
               </option>
             ))}
           </select>
@@ -36,11 +46,11 @@ export function DuelView(props: {
           Intercambiar
         </button>
         <label>
-          Modelo B
+          Esfuerzo B
           <select value={right.id} onChange={(event) => props.onRight(event.target.value)}>
-            {props.models.map((model) => (
-              <option key={model.id} value={model.id}>
-                {model.name}
+            {props.rows.map((row) => (
+              <option key={row.id} value={row.id}>
+                {rowLabel(row)}
               </option>
             ))}
           </select>
@@ -48,14 +58,30 @@ export function DuelView(props: {
       </div>
       <div className="duel-grid">
         <article>
-          <h2>{left.name}</h2>
-          <p>Inteligencia {leftIq === null ? <Missing title="El JSON oficial no trae inteligencia en el esfuerzo de referencia." /> : formatNumber(leftIq)}</p>
-          <p>La inteligencia sale del JSON oficial, en el esfuerzo de referencia. Las pruebas de código están en la tabla.</p>
+          <h2>{left.model.name}</h2>
+          {left.effortLabel ? <p className="meta">{left.effortLabel}</p> : null}
+          <p>
+            Inteligencia{" "}
+            {leftIq === null ? (
+              <Missing title="Este esfuerzo no publica inteligencia." />
+            ) : (
+              formatNumber(leftIq)
+            )}
+          </p>
+          <p>La inteligencia es la que publica este esfuerzo. Las pruebas de código están en la tabla.</p>
         </article>
         <article>
-          <h2>{right.name}</h2>
-          <p>Inteligencia {rightIq === null ? <Missing title="El JSON oficial no trae inteligencia en el esfuerzo de referencia." /> : formatNumber(rightIq)}</p>
-          <p>La inteligencia sale del JSON oficial, en el esfuerzo de referencia. Las pruebas de código están en la tabla.</p>
+          <h2>{right.model.name}</h2>
+          {right.effortLabel ? <p className="meta">{right.effortLabel}</p> : null}
+          <p>
+            Inteligencia{" "}
+            {rightIq === null ? (
+              <Missing title="Este esfuerzo no publica inteligencia." />
+            ) : (
+              formatNumber(rightIq)
+            )}
+          </p>
+          <p>La inteligencia es la que publica este esfuerzo. Las pruebas de código están en la tabla.</p>
         </article>
       </div>
       <div className="panel">

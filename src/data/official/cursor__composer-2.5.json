@@ -12,13 +12,13 @@
       "publishedBlendUsd": null,
       "outputTokensPerSec": null,
       "ttftSeconds": null,
-      "contextTokens": null,
+      "contextTokens": 200000,
       "benchmarks": [
         {
           "name": "SWE-bench Verified",
           "score": 79.60,
           "unit": "percent",
-          "pageLabel": null,
+          "pageLabel": "Composer 2.5",
           "harness": "Cursor CLI",
           "variant": null,
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
@@ -28,7 +28,7 @@
           "name": "Terminal-Bench 2.1",
           "score": 58.43,
           "unit": "percent",
-          "pageLabel": null,
+          "pageLabel": "Composer 2.5",
           "harness": "Cursor CLI",
           "variant": null,
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
@@ -45,7 +45,7 @@
       "publishedBlendUsd": null,
       "outputTokensPerSec": null,
       "ttftSeconds": null,
-      "contextTokens": null,
+      "contextTokens": 200000,
       "benchmarks": []
     }
   ],

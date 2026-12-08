@@ -193,6 +193,16 @@
           "variant": null,
           "sourceUrl": "https://www.tbench.ai/leaderboard",
           "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 63.13,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
         }
       ]
     },
@@ -449,29 +459,6 @@
           "variant": null,
           "sourceUrl": "https://artificialanalysis.ai/es/models/gemini-4-carbon",
           "asOf": null
-        }
-      ]
-    },
-    {
-      "pageLabel": null,
-      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
-      "intelligence": null,
-      "inputUsdPerMillion": null,
-      "outputUsdPerMillion": null,
-      "publishedBlendUsd": null,
-      "outputTokensPerSec": null,
-      "ttftSeconds": null,
-      "contextTokens": null,
-      "benchmarks": [
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 63.13,
-          "unit": "percent",
-          "pageLabel": null,
-          "harness": "Mini-SWE-agent",
-          "variant": null,
-          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
-          "asOf": "2026-12-07"
         }
       ]
     }

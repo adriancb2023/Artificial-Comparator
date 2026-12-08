@@ -1,4 +1,4 @@
-import { codingPublished, hasOfficial, isCodingColumn } from "./official";
+import { codingInEffort, hasOfficial, isCodingColumn, type OfficialEffort } from "./official";
 import type { Model } from "./schema";
 
 export const CODING_CATEGORIES = [
@@ -60,9 +60,9 @@ export function independentBenchmark(model: Model, benchmarkId: string) {
   return rows.find((item) => item.column) ?? rows[0];
 }
 
-export function categoryScore(model: Model, sort: string): number | null {
-  if (isCodingColumn(sort) && hasOfficial(model.id)) {
-    return codingPublished(model.id, sort)?.score ?? null;
+export function categoryScore(model: Model, sort: string, effort: OfficialEffort | null = null): number | null {
+  if (isCodingColumn(sort) && (effort !== null || hasOfficial(model.id))) {
+    return effort === null ? null : (codingInEffort(effort, sort)?.score ?? null);
   }
   const category = CODING_CATEGORIES.find((item) => item.sort === sort);
   if (category === undefined) {

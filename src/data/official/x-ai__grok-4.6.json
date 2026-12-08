@@ -426,6 +426,46 @@
           "variant": null,
           "sourceUrl": "https://www.tbench.ai/?version=3.0",
           "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 95.6,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+          "asOf": "2026-09-01"
+        },
+        {
+          "name": "LiveCodeBench",
+          "score": 88.22,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+          "asOf": "2026-09-01"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 78.28,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 17.17,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
         }
       ]
     },
@@ -732,59 +772,6 @@
           "variant": null,
           "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
           "asOf": "2026-09-22"
-        }
-      ]
-    },
-    {
-      "pageLabel": null,
-      "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
-      "intelligence": null,
-      "inputUsdPerMillion": null,
-      "outputUsdPerMillion": null,
-      "publishedBlendUsd": null,
-      "outputTokensPerSec": null,
-      "ttftSeconds": null,
-      "contextTokens": null,
-      "benchmarks": [
-        {
-          "name": "SWE-bench Verified",
-          "score": 95.6,
-          "unit": "percent",
-          "pageLabel": null,
-          "harness": "Mini-SWE-agent",
-          "variant": null,
-          "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
-          "asOf": "2026-09-01"
-        },
-        {
-          "name": "LiveCodeBench",
-          "score": 88.22,
-          "unit": "percent",
-          "pageLabel": null,
-          "harness": null,
-          "variant": null,
-          "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
-          "asOf": "2026-09-01"
-        },
-        {
-          "name": "Terminal-Bench 2.1",
-          "score": 78.28,
-          "unit": "percent",
-          "pageLabel": null,
-          "harness": "Terminus 2",
-          "variant": null,
-          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
-          "asOf": "2026-10-01"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 17.17,
-          "unit": "percent",
-          "pageLabel": null,
-          "harness": "Mini-SWE-agent",
-          "variant": null,
-          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
-          "asOf": "2026-12-07"
         }
       ]
     }

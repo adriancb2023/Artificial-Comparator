@@ -25,8 +25,48 @@
           "asOf": null
         },
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.7323008849557522,
+          "unit": "rate",
+          "pageLabel": "max",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 88.3895131086142,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 59.0909090909091,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 59.0909090909091,
+          "unit": "percent",
+          "pageLabel": "max",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.7964601769911505,
           "unit": "rate",
           "pageLabel": "max",
           "harness": "mini-swe-agent",
@@ -48,8 +88,48 @@
       "contextTokens": 1000000,
       "benchmarks": [
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.7411504424778761,
+          "unit": "rate",
+          "pageLabel": "xhigh",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 89.1385767790262,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 59.5959595959596,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 60.1010101010101,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.8053097345132744,
           "unit": "rate",
           "pageLabel": "xhigh",
           "harness": "mini-swe-agent",
@@ -91,8 +171,48 @@
           "asOf": "2026-09-22"
         },
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.7323008849557522,
+          "unit": "rate",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 89.8876404494382,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 54.040404040404,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 54.5454545454545,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.8230088495575221,
           "unit": "rate",
           "pageLabel": "high",
           "harness": "mini-swe-agent",
@@ -114,8 +234,48 @@
       "contextTokens": 1000000,
       "benchmarks": [
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.7278761061946902,
+          "unit": "rate",
+          "pageLabel": "medium",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 89.5131086142322,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 49.4949494949495,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 51.010101010101,
+          "unit": "percent",
+          "pageLabel": "medium",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.8230088495575221,
           "unit": "rate",
           "pageLabel": "medium",
           "harness": "mini-swe-agent",
@@ -137,8 +297,48 @@
       "contextTokens": 1000000,
       "benchmarks": [
         {
-          "name": "pass@1",
+          "name": "DeepSWE pass@1",
           "score": 0.6703539823008849,
+          "unit": "rate",
+          "pageLabel": "low",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://deepswe.datacurve.ai/artifacts/v1.1/leaderboard-live.json",
+          "asOf": "2026-09-22"
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 88.0149812734082,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 41.9191919191919,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 4.1",
+          "score": 43.4343434343434,
+          "unit": "percent",
+          "pageLabel": "low",
+          "harness": null,
+          "variant": null,
+          "sourceUrl": "https://artificialanalysis.ai/es/models/gpt-6-astra",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE pass@4",
+          "score": 0.7964601769911505,
           "unit": "rate",
           "pageLabel": "low",
           "harness": "mini-swe-agent",

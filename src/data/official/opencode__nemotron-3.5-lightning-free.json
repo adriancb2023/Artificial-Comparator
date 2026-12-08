@@ -23,7 +23,7 @@
       "outputUsdPerMillion": 0.20,
       "publishedBlendUsd": 0.0565,
       "outputTokensPerSec": 245,
-      "ttftSeconds": null,
+      "ttftSeconds": 12.28,
       "contextTokens": 1000000,
       "benchmarks": [
         {
@@ -281,6 +281,199 @@
           "variant": null,
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
           "asOf": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "pageLabel": null,
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "intelligence": null,
+      "inputUsdPerMillion": null,
+      "outputUsdPerMillion": null,
+      "publishedBlendUsd": null,
+      "outputTokensPerSec": null,
+      "ttftSeconds": null,
+      "contextTokens": null,
+      "benchmarks": [
+        {
+          "name": "SWE-bench Verified",
+          "score": 51.56,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "NeMo Evaluator",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 24.58,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "NeMo Evaluator",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 60,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "OpenCode",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 58.4,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Copilot",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 57.4,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Claude",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 54.5,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Pi",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 50.7,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 48.7,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "OpenHands",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 45.7,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Hermes",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "SWE-bench Verified",
+          "score": 11.9,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Codex",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 29.7,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 29.1,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "OpenCode",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 29,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Claude",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 27,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Copilot",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 26.1,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "OpenHands",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 25.8,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Hermes",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 24.5,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Pi",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 2.9,
+          "unit": "percent",
+          "pageLabel": null,
+          "harness": "Codex",
+          "variant": null,
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+          "asOf": null
         }
       ]
     }

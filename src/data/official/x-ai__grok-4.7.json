@@ -293,6 +293,26 @@
           "variant": null,
           "sourceUrl": "https://www.tbench.ai/?version=4.0",
           "asOf": null
+        },
+        {
+          "name": "Terminal-Bench 2.1",
+          "score": 73.41,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": "Terminus 2",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+          "asOf": "2026-10-01"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 28.79,
+          "unit": "percent",
+          "pageLabel": "xhigh",
+          "harness": "Mini-SWE-agent",
+          "variant": null,
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+          "asOf": "2026-12-07"
         }
       ]
     },
@@ -475,6 +495,16 @@
           "harness": null,
           "variant": null,
           "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
+          "asOf": null
+        },
+        {
+          "name": "DeepSWE 1.1",
+          "score": 71,
+          "unit": "percent",
+          "pageLabel": "high",
+          "harness": "mini-swe-agent",
+          "variant": null,
+          "sourceUrl": "https://media.x.ai/v1/website/4p7card-5eccc980.pdf",
           "asOf": null
         }
       ]
@@ -659,39 +689,6 @@
           "variant": null,
           "sourceUrl": "https://artificialanalysis.ai/es/models/grok-4-7",
           "asOf": null
-        }
-      ]
-    },
-    {
-      "pageLabel": null,
-      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
-      "intelligence": null,
-      "inputUsdPerMillion": null,
-      "outputUsdPerMillion": null,
-      "publishedBlendUsd": null,
-      "outputTokensPerSec": null,
-      "ttftSeconds": null,
-      "contextTokens": null,
-      "benchmarks": [
-        {
-          "name": "Terminal-Bench 2.1",
-          "score": 73.41,
-          "unit": "percent",
-          "pageLabel": null,
-          "harness": "Terminus 2",
-          "variant": null,
-          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
-          "asOf": "2026-10-01"
-        },
-        {
-          "name": "Terminal-Bench 4.0",
-          "score": 28.79,
-          "unit": "percent",
-          "pageLabel": null,
-          "harness": "Mini-SWE-agent",
-          "variant": null,
-          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
-          "asOf": "2026-12-07"
         }
       ]
     }

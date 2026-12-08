@@ -1,6 +1,5 @@
-import { officialModel, referenceEffortIndex, referenceSheet } from "../domain/official";
 import type { OfficialBenchmark, OfficialEffort } from "../domain/official";
-import type { Model } from "../domain/schema";
+import type { CatalogRow } from "../domain/query";
 import { licenseLabel, surfaceLabel, modalityInLabel, modalityOutLabel } from "./format";
 import { PublishedFigure } from "./Published";
 
@@ -63,69 +62,46 @@ function BenchmarkItem(props: { benchmark: OfficialBenchmark }) {
   );
 }
 
-export function Detail(props: { model: Model; onClose: () => void }) {
-  const record = officialModel(props.model.id);
-  const sheet = referenceSheet(props.model.id);
-  const referenceIndex = referenceEffortIndex(props.model.id);
-  const referenceEffort =
-    record !== undefined && referenceIndex !== null ? (record.efforts[referenceIndex] ?? null) : null;
+export function Detail(props: { row: CatalogRow; onClose: () => void }) {
+  const model = props.row.model;
+  const effort = props.row.effort;
+  const label = props.row.effortLabel;
 
   return (
-    <section className="panel" aria-label={`Detalle de ${props.model.name}`}>
+    <section className="panel" aria-label={`Detalle de ${model.name}${label ? `, ${label}` : ""}`}>
       <div className="panel-head">
-        <h2>{props.model.name}</h2>
+        <h2>{model.name}</h2>
         <button type="button" onClick={props.onClose}>
           Cerrar
         </button>
       </div>
+      {label ? <p className="meta">{label}</p> : null}
       <p className="meta">
-        {props.model.creator}. {licenseLabel(props.model.license)}.{" "}
-        {props.model.surfaces.map(surfaceLabel).join(", ")}.
+        {model.creator}. {licenseLabel(model.license)}. {model.surfaces.map(surfaceLabel).join(", ")}.
       </p>
       <p className="meta">
-        Entrada {props.model.inputModalities.map(modalityInLabel).join(", ")}. Salida{" "}
-        {props.model.outputModalities.map(modalityOutLabel).join(", ")}.
+        Entrada {model.inputModalities.map(modalityInLabel).join(", ")}. Salida{" "}
+        {model.outputModalities.map(modalityOutLabel).join(", ")}.
       </p>
-      <h3>En la tabla</h3>
-      <p className="meta">
-        {sheet === null
-          ? "Sin esfuerzo de referencia"
-          : (sheet.pageLabel ?? "Sin pageLabel")}
-      </p>
-      <EffortFacts effort={referenceEffort} />
-      <h3>Esfuerzos publicados</h3>
-      {record === undefined ? (
-        <p>No hay JSON oficial para este modelo.</p>
-      ) : record.efforts.length === 0 ? (
-        <p>El JSON oficial no trae esfuerzos.</p>
+      <h3>Este esfuerzo</h3>
+      {effort?.sourceUrl ? (
+        <p className="meta">
+          <a href={effort.sourceUrl} target="_blank" rel="noreferrer">
+            {effort.sourceUrl}
+          </a>
+        </p>
+      ) : null}
+      <EffortFacts effort={effort} />
+      {effort === null || effort.benchmarks.length === 0 ? (
+        <p>Este esfuerzo no publica benchmarks.</p>
       ) : (
-        record.efforts.map((effort, index) => (
-          <section key={`${effort.pageLabel ?? "sin-etiqueta"}-${effort.sourceUrl ?? "sin-fuente"}-${index}`}>
-            <h3>
-              {effort.pageLabel ?? "Sin pageLabel"}
-              {index === referenceIndex ? <span className="tag">referencia</span> : null}
-            </h3>
-            {effort.sourceUrl ? (
-              <p className="meta">
-                <a href={effort.sourceUrl} target="_blank" rel="noreferrer">
-                  {effort.sourceUrl}
-                </a>
-              </p>
-            ) : null}
-            <EffortFacts effort={effort} />
-            {effort.benchmarks.length === 0 ? (
-              <p>Este esfuerzo no publica benchmarks.</p>
-            ) : (
-              <ul className="benchmarks">
-                {effort.benchmarks.map((benchmark, benchIndex) => (
-                  <li key={`${benchmark.name}-${benchmark.variant ?? "sin-variante"}-${benchIndex}`}>
-                    <BenchmarkItem benchmark={benchmark} />
-                  </li>
-                ))}
-              </ul>
-            )}
-          </section>
-        ))
+        <ul className="benchmarks">
+          {effort.benchmarks.map((benchmark, benchIndex) => (
+            <li key={`${benchmark.name}-${benchmark.variant ?? "sin-variante"}-${benchIndex}`}>
+              <BenchmarkItem benchmark={benchmark} />
+            </li>
+          ))}
+        </ul>
       )}
     </section>
   );
